@@ -1,0 +1,2951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M2-R5 Web Designing &amp; Publishing (Jan 2023 Set 1) — Vidya Computer Education, Fatehpur</title>
+  <style>
+    /* =====================================================================
+       Blogger-Safe Self-Contained Design System & Responsive Styles
+       No external network dependencies; high contrast for Hindi + English.
+       ===================================================================== */
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-accent-soft: #eff6ff;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --primary-hover: #1e40af;
+      --secondary: #0f766e;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --border-light: #e2e8f0;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --success-border: #86efac;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --danger-border: #fca5a5;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --warn-border: #fcd34d;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 12px 30px rgba(15, 23, 42, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+
+    .vce-wrapper {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px;
+    }
+
+    /* Header / Brand Banner */
+    .vce-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 58%, #0f766e 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 14px;
+    }
+
+    .vce-banner-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .vce-brand-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #f8fafc;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .vce-title {
+      margin: 0 0 4px 0;
+      font-size: clamp(1.25rem, 2.6vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .vce-subtitle {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+
+    .vce-blog-link {
+      color: #fde68a;
+      font-weight: 600;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+
+    .vce-blog-link:hover {
+      color: #ffffff;
+    }
+
+    .vce-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .vce-pill {
+      background: rgba(15, 23, 42, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      padding: 5px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    /* Language Toggle & Blogger Helper Bar */
+    .vce-toolbar {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .vce-toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .vce-group-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 2px;
+    }
+
+    .vce-seg-btn {
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .vce-seg-btn:hover {
+      border-color: var(--primary);
+      background: var(--bg-accent-soft);
+    }
+
+    .vce-seg-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Student Setup & Timer Sticky Bar */
+    .vce-session-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+      position: sticky;
+      top: 8px;
+      z-index: 40;
+    }
+
+    .vce-session-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      align-items: center;
+    }
+
+    .vce-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .vce-input {
+      flex: 1 1 130px;
+      min-width: 120px;
+      padding: 8px 11px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      color: var(--text-main);
+      background: var(--bg-subtle);
+    }
+
+    .vce-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+    }
+
+    .vce-timer-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .vce-clock {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .vce-clock.warning {
+      color: var(--danger);
+    }
+
+    .vce-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+
+    .vce-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .vce-btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .vce-btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .vce-btn-success {
+      background: var(--success);
+      color: #ffffff;
+    }
+
+    .vce-btn-success:hover:not(:disabled) {
+      filter: brightness(0.93);
+    }
+
+    .vce-btn-warn {
+      background: var(--warn-bg);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .vce-btn-outline {
+      background: #ffffff;
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    .vce-btn-outline:hover:not(:disabled) {
+      background: var(--bg-subtle);
+      border-color: #94a3b8;
+    }
+
+    .vce-btn-sm {
+      padding: 5px 10px;
+      font-size: 0.8rem;
+    }
+
+    /* Main Workspace Layout: Palette + Questions */
+    .vce-layout {
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .vce-layout {
+        grid-template-columns: 1fr;
+      }
+      .vce-session-bar {
+        position: static;
+      }
+    }
+
+    /* Palette Panel */
+    .vce-palette-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 901px) {
+      .vce-palette-card {
+        position: sticky;
+        top: 96px;
+      }
+    }
+
+    .vce-palette-title {
+      margin: 0 0 8px 0;
+      font-size: 0.95rem;
+      font-weight: 800;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .vce-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .vce-stat-chip {
+      padding: 6px 4px;
+      border-radius: var(--radius-sm);
+      font-size: 0.76rem;
+      font-weight: 700;
+      border: 1px solid var(--border-light);
+    }
+
+    .vce-stat-ans {
+      background: var(--success-bg);
+      color: var(--success);
+      border-color: var(--success-border);
+    }
+
+    .vce-stat-rev {
+      background: var(--warn-bg);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .vce-stat-unans {
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+    }
+
+    .vce-filter-group {
+      margin-bottom: 10px;
+    }
+
+    .vce-filter-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .vce-select {
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .vce-palette-grid {
+      display: grid;
+      grid-template-columns: repeat(10, 1fr);
+      gap: 4px;
+      max-height: 290px;
+      overflow-y: auto;
+      padding: 4px 2px;
+    }
+
+    @media (max-width: 900px) {
+      .vce-palette-grid {
+        grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+        max-height: 180px;
+      }
+    }
+
+    .vce-q-dot {
+      height: 28px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-main);
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.1s ease;
+    }
+
+    .vce-q-dot:hover {
+      transform: scale(1.06);
+      border-color: var(--primary);
+    }
+
+    .vce-q-dot.answered {
+      background: var(--success);
+      border-color: var(--success);
+      color: #ffffff;
+    }
+
+    .vce-q-dot.review {
+      background: #f59e0b;
+      border-color: #d97706;
+      color: #ffffff;
+    }
+
+    .vce-q-dot.answered.review {
+      background: linear-gradient(135deg, var(--success) 50%, #f59e0b 50%);
+      border-color: var(--success);
+      color: #ffffff;
+    }
+
+    .vce-q-dot.graded-correct {
+      background: var(--success);
+      border-color: var(--success);
+      color: #ffffff;
+    }
+
+    .vce-q-dot.graded-wrong {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #ffffff;
+    }
+
+    .vce-q-dot.graded-unans {
+      background: #e2e8f0;
+      border-color: #94a3b8;
+      color: #334155;
+    }
+
+    .vce-legend {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .vce-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .vce-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      display: inline-block;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+
+    /* Score Summary Banner (Shown after Grading) */
+    .vce-score-card {
+      background: var(--bg-card);
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .vce-score-card.visible {
+      display: block;
+    }
+
+    .vce-score-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 10px;
+      margin: 12px 0 14px 0;
+    }
+
+    .vce-metric-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .vce-metric-val {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .vce-metric-lbl {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Question Cards */
+    .vce-questions-stream {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .vce-q-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+
+    .vce-q-card.is-review {
+      border-left: 5px solid #f59e0b;
+    }
+
+    .vce-q-card.graded-correct {
+      border-color: var(--success-border);
+      background: #fafffb;
+    }
+
+    .vce-q-card.graded-wrong {
+      border-color: var(--danger-border);
+      background: #fffafa;
+    }
+
+    .vce-q-card.graded-unans {
+      border-color: #cbd5e1;
+      background: #f8fafc;
+    }
+
+    .vce-q-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .vce-q-badge {
+      background: var(--bg-accent-soft);
+      color: var(--primary-dark);
+      border: 1px solid #bfdbfe;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .vce-q-status-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+    }
+
+    .tag-correct {
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .tag-wrong {
+      background: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    .tag-unans {
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    .tag-review {
+      background: var(--warn-bg);
+      color: var(--warn);
+    }
+
+    .vce-q-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .vce-q-prompt-en {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 6px 0;
+    }
+
+    .vce-q-prompt-hi {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #1e293b;
+      margin: 0 0 12px 0;
+    }
+
+    /* Language Mode Visibility Rules */
+    body.lang-en .vce-hi-text,
+    body.lang-en .vce-q-prompt-hi {
+      display: none !important;
+    }
+
+    body.lang-hi .vce-en-text,
+    body.lang-hi .vce-q-prompt-en {
+      display: none !important;
+    }
+
+    /* Options List */
+    .vce-options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .vce-option-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .vce-option-label:hover {
+      border-color: var(--primary);
+      background: var(--bg-accent-soft);
+    }
+
+    .vce-option-label.selected {
+      border-color: var(--primary);
+      background: #dbeafe;
+      font-weight: 600;
+    }
+
+    .vce-option-label.opt-correct-answer {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .vce-option-label.opt-wrong-choice {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #7f1d1d;
+      font-weight: 700;
+    }
+
+    .vce-option-label input[type="radio"] {
+      margin-top: 3px;
+      accent-color: var(--primary);
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .vce-opt-key {
+      font-weight: 800;
+      min-width: 22px;
+      color: var(--primary-dark);
+    }
+
+    .vce-opt-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .vce-opt-en {
+      font-size: 0.94rem;
+    }
+
+    .vce-opt-hi {
+      font-size: 0.91rem;
+      color: #334155;
+    }
+
+    /* Answer Key & Explanation Drawer inside Question Card */
+    .vce-explain-box {
+      margin-top: 12px;
+      padding: 11px 13px;
+      border-radius: var(--radius-sm);
+      background: #f1f5f9;
+      border-left: 4px solid var(--secondary);
+      font-size: 0.88rem;
+      display: none;
+    }
+
+    .vce-explain-box.open {
+      display: block;
+    }
+
+    /* Modals & Blogger Embed Drawer */
+    .vce-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.58);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .vce-modal-backdrop.open {
+      display: flex;
+    }
+
+    .vce-modal {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      max-width: 560px;
+      width: 100%;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-lg);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .vce-modal h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.15rem;
+    }
+
+    .vce-code-box {
+      width: 100%;
+      min-height: 110px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #0f172a;
+      color: #e2e8f0;
+      margin: 8px 0;
+    }
+
+    .vce-toast {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      z-index: 200;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+      pointer-events: none;
+    }
+
+    .vce-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .vce-footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding: 14px;
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+    }
+
+    /* Print Stylesheet */
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 12pt;
+      }
+      .vce-session-bar,
+      .vce-toolbar,
+      .vce-palette-card,
+      .vce-q-actions,
+      .vce-modal-backdrop,
+      .vce-toast,
+      #openEmbedBtn,
+      #printPaperBtn {
+        display: none !important;
+      }
+      .vce-layout {
+        display: block;
+      }
+      .vce-q-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #94a3b8;
+        margin-bottom: 10px;
+      }
+      .vce-explain-box {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+<body class="lang-both">
+  <div class="vce-wrapper" id="m2r5MockApp">
+    <!-- 1. Header / Brand Banner -->
+    <header class="vce-banner">
+      <div class="vce-banner-top">
+        <div>
+          <span class="vce-brand-tag">Vidya Computer Education, Fatehpur</span>
+          <h1 class="vce-title">NIELIT O Level — M2-R5: Web Designing &amp; Publishing</h1>
+          <p class="vce-subtitle">
+            Official Bilingual Mock Exam (January 2023 Set 1) &bull; Blog Portal:
+            <a class="vce-blog-link" href="https://vidyacomputereducationfatehpur.blogspot.com/" target="_blank" rel="noopener noreferrer">
+              https://vidyacomputereducationfatehpur.blogspot.com/
+            </a>
+          </p>
+        </div>
+        <div class="vce-q-actions">
+          <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="openEmbedBtn">
+            Blogger Embed &amp; Link Helper
+          </button>
+          <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="printPaperBtn">
+            Print / Save PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="vce-meta-pills">
+        <span class="vce-pill">100 Questions</span>
+        <span class="vce-pill">120 Minutes (2 Hours)</span>
+        <span class="vce-pill">100 Marks (+1 Each)</span>
+        <span class="vce-pill">No Negative Marking</span>
+        <span class="vce-pill">English &amp; Hindi</span>
+      </div>
+    </header>
+
+    <!-- Language View Mode & Quick Action Toolbar -->
+    <div class="vce-toolbar">
+      <div class="vce-toolbar-group" role="group" aria-label="Language view mode">
+        <span class="vce-group-label">Language View:</span>
+        <button type="button" class="vce-seg-btn active" data-lang="both" id="langBothBtn">Both English &amp; Hindi</button>
+        <button type="button" class="vce-seg-btn" data-lang="en" id="langEnBtn">English Only</button>
+        <button type="button" class="vce-seg-btn" data-lang="hi" id="langHiBtn">Hindi Only</button>
+      </div>
+
+      <div class="vce-toolbar-group">
+        <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="toggleAllExplanationsBtn" style="display:none;">
+          Show All Answer Keys &amp; Explanations
+        </button>
+        <button type="button" class="vce-btn vce-btn-warn vce-btn-sm" id="resetExamBtn">
+          Reset Exam
+        </button>
+        <button type="button" class="vce-btn vce-btn-success vce-btn-sm" id="submitExamTopBtn">
+          Submit Exam
+        </button>
+      </div>
+    </div>
+
+    <!-- 2. Student & Session Setup / Live Timer Bar -->
+    <section class="vce-session-bar" aria-label="Candidate details and timer">
+      <div class="vce-session-grid">
+        <div class="vce-input-row">
+          <input type="text" class="vce-input" id="candidateName" placeholder="Candidate Name (Optional)" aria-label="Candidate Name" />
+          <input type="text" class="vce-input" id="candidateRoll" placeholder="Roll No. (Optional)" aria-label="Roll Number" />
+        </div>
+
+        <div class="vce-timer-box">
+          <div>
+            <div style="font-size:0.74rem;font-weight:700;color:var(--text-muted);">TIME REMAINING (2:00:00)</div>
+            <div class="vce-clock" id="timerDisplay">02:00:00</div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button type="button" class="vce-btn vce-btn-primary vce-btn-sm" id="timerToggleBtn">Start</button>
+            <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="timerResetBtn">Reset</button>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="vce-btn vce-btn-success" id="submitExamMainBtn" style="width:100%;">
+            Submit &amp; Grade 100 Questions
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Grading Summary Banner (Revealed Upon Submission) -->
+    <section class="vce-score-card" id="scoreSummaryCard" aria-live="polite">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+        <div>
+          <h2 style="margin:0;font-size:1.25rem;color:var(--primary-dark);" id="resultGreeting">Exam Result Summary</h2>
+          <p style="margin:2px 0 0 0;font-size:0.88rem;color:var(--text-muted);" id="resultCandidateMeta"></p>
+        </div>
+        <span class="vce-q-badge" id="gradeBadge" style="font-size:0.95rem;padding:6px 14px;">Grade: --</span>
+      </div>
+
+      <div class="vce-score-grid">
+        <div class="vce-metric-box">
+          <div class="vce-metric-val" id="scoreTotal">0 / 100</div>
+          <div class="vce-metric-lbl">Total Marks (+1 / 0 Neg.)</div>
+        </div>
+        <div class="vce-metric-box">
+          <div class="vce-metric-val" id="scorePercentage">0.0%</div>
+          <div class="vce-metric-lbl">Percentage</div>
+        </div>
+        <div class="vce-metric-box">
+          <div class="vce-metric-val" style="color:var(--success);" id="scoreCorrect">0</div>
+          <div class="vce-metric-lbl">Correct</div>
+        </div>
+        <div class="vce-metric-box">
+          <div class="vce-metric-val" style="color:var(--danger);" id="scoreWrong">0</div>
+          <div class="vce-metric-lbl">Incorrect</div>
+        </div>
+        <div class="vce-metric-box">
+          <div class="vce-metric-val" style="color:var(--text-muted);" id="scoreUnanswered">100</div>
+          <div class="vce-metric-lbl">Unattempted</div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <button type="button" class="vce-btn vce-btn-primary vce-btn-sm" id="filterWrongBtn">Review Incorrect</button>
+        <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="filterUnansBtn">Review Unattempted</button>
+        <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="filterAllFromResultBtn">Show All 100 Questions</button>
+        <button type="button" class="vce-btn vce-btn-warn vce-btn-sm" id="reattemptExamBtn">Reattempt Exam</button>
+      </div>
+    </section>
+
+    <!-- Main Content Grid: Question Palette + 100 Questions -->
+    <div class="vce-layout">
+      <aside class="vce-palette-card" aria-label="Question Palette and Filters">
+        <h2 class="vce-palette-title">
+          <span>Question Navigator</span>
+          <span id="visibleCountLabel" style="font-size:0.78rem;color:var(--text-muted);">100 Qs</span>
+        </h2>
+
+        <div class="vce-stats-strip">
+          <div class="vce-stat-chip vce-stat-ans">Ans: <span id="statAnswered">0</span></div>
+          <div class="vce-stat-chip vce-stat-rev">Rev: <span id="statReview">0</span></div>
+          <div class="vce-stat-chip vce-stat-unans">Left: <span id="statUnanswered">100</span></div>
+        </div>
+
+        <div class="vce-filter-group">
+          <label class="vce-filter-label" for="sectionFilter">Section / Review Filter</label>
+          <select class="vce-select" id="sectionFilter">
+            <option value="all">All 100 Questions (Q1–Q100)</option>
+            <option value="q1-25">Section 1: Q1 – Q25</option>
+            <option value="q26-50">Section 2: Q26 – Q50</option>
+            <option value="q51-75">Section 3: Q51 – Q75</option>
+            <option value="q76-100">Section 4: Q76 – Q100</option>
+            <option value="review">Marked for Review Only</option>
+            <option value="unanswered">Unanswered Only</option>
+            <option value="wrong">Incorrect Only (After Submit)</option>
+          </select>
+        </div>
+
+        <div class="vce-palette-grid" id="paletteGrid" aria-label="Question numbers 1 to 100"></div>
+
+        <div class="vce-legend">
+          <span class="vce-legend-item"><i class="vce-swatch" style="background:#ffffff;"></i> Unanswered</span>
+          <span class="vce-legend-item"><i class="vce-swatch" style="background:#15803d;"></i> Answered</span>
+          <span class="vce-legend-item"><i class="vce-swatch" style="background:#f59e0b;"></i> Review</span>
+          <span class="vce-legend-item"><i class="vce-swatch" style="background:#b91c1c;"></i> Wrong</span>
+        </div>
+      </aside>
+
+      <main class="vce-questions-stream" id="questionsContainer" aria-label="M2-R5 Questions"></main>
+    </div>
+
+    <footer class="vce-footer">
+      <strong>Vidya Computer Education, Fatehpur</strong> &bull; NIELIT O Level (M2-R5: Web Designing &amp; Publishing — Jan 2023 Set 1) &bull;
+      <a href="https://vidyacomputereducationfatehpur.blogspot.com/" target="_blank" rel="noopener noreferrer">vidyacomputereducationfatehpur.blogspot.com</a>
+    </footer>
+  </div>
+
+  <!-- Submit Confirmation Modal -->
+  <div class="vce-modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <div class="vce-modal">
+      <h3 id="submitModalTitle">Submit M2-R5 Mock Exam?</h3>
+      <p id="submitModalSummary" style="margin:6px 0 14px 0;color:var(--text-muted);font-size:0.94rem;"></p>
+      <div style="display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="vce-btn vce-btn-outline" id="cancelSubmitBtn">Continue Answering</button>
+        <button type="button" class="vce-btn vce-btn-success" id="confirmSubmitBtn">Confirm &amp; Show Score</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blogger Embed & Link Helper Modal -->
+  <div class="vce-modal-backdrop" id="embedModal" role="dialog" aria-modal="true" aria-labelledby="embedModalTitle">
+    <div class="vce-modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 id="embedModalTitle">Blogger Link &amp; Embed Helper</h3>
+        <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="closeEmbedBtn">Close</button>
+      </div>
+      <p style="margin:6px 0;font-size:0.88rem;color:var(--text-muted);">
+        Publish this standalone HTML file as a Blogger Page/Post or host it and embed inside <strong>vidyacomputereducationfatehpur.blogspot.com</strong> using an <code>&lt;iframe&gt;</code>:
+      </p>
+
+      <label style="font-size:0.8rem;font-weight:700;">1. Blogger Direct Link Reference:</label>
+      <input type="text" class="vce-input" style="width:100%;margin:4px 0 10px 0;" readonly value="https://vidyacomputereducationfatehpur.blogspot.com/" id="blogUrlInput" />
+
+      <label style="font-size:0.8rem;font-weight:700;">2. Blogger HTML Embed Snippet:</label>
+      <textarea class="vce-code-box" readonly id="bloggerEmbedCode">&lt;div style="width:100%;max-width:100%;margin:12px auto;"&gt;
+  &lt;iframe src="YOUR_HOSTED_M2R5_EXAM_URL.html" title="NIELIT O Level M2-R5 Mock Exam - Vidya Computer Education Fatehpur" style="width:100%;height:1100px;border:1px solid #cbd5e1;border-radius:10px;" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</textarea>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="vce-btn vce-btn-primary vce-btn-sm" id="copyEmbedBtn">Copy Embed Code</button>
+        <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" id="copyUrlBtn">Copy Blog URL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="vce-toast" id="toastBox" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =====================================================================
+       Complete 100 Bilingual Questions Data — M2-R5 (Jan 2023 Set 1)
+       ===================================================================== */
+    const M2R5_QUESTIONS = [
+      {
+        id: 1,
+        en: "Which is not a valid Background property of CSS?",
+        hi: "कौन सी सीएसएस की वैलिड बैकग्राउंड प्रापर्टी नहीं है?",
+        options: {
+          A: { en: "background-image", hi: "बैकग्राउंड-इमेज" },
+          B: { en: "background-position", hi: "बैकग्राउंड-पोजीशन" },
+          C: { en: "background-color", hi: "बैकग्राउंड-कलर" },
+          D: { en: "background-iterate", hi: "बैकग्राउंड-इटरेट" }
+        },
+        ans: "D",
+        exp: "background-image, background-position, and background-color are standard CSS background properties; background-iterate does not exist (repeat tiling uses background-repeat)."
+      },
+      {
+        id: 2,
+        en: "What is not true about W3.CSS?",
+        hi: "W3.CSS के बारे में क्या सही नहीं है ?",
+        options: {
+          A: { en: "W3.CSS is a modern, responsive, mobile first CSS framework", hi: "W3.CSS एक आधुनिक, उत्तरदायी, मोबाइल का पहला सीएसएस फ्रेमवर्क है" },
+          B: { en: "W3.CSS provides equality for all browsers", hi: "W3.CSS सभी ब्राउज़रों के लिए समानता प्रदान करता है" },
+          C: { en: "W3.CSS provides equality for all devices", hi: "W3.CSS सभी उपकरणों के लिए समानता प्रदान करता है" },
+          D: { en: "W3.CSS is not the standard CSS", hi: "W3.CSS मानक सीएसएस नहीं है" }
+        },
+        ans: "D",
+        exp: "W3.CSS uses pure, standard CSS without external JavaScript or jQuery dependencies, providing consistent styling across browsers and devices."
+      },
+      {
+        id: 3,
+        en: "The __________ property allows to indent the first line of text in an element.",
+        hi: "__________ प्रापर्टी किसी एलीमेंट में टेक्स्ट की पहली पंक्ति को इंडेंट करने की अनुमति देती है।",
+        options: {
+          A: { en: "text-first", hi: "text-first" },
+          B: { en: "text-indent", hi: "text-indent" },
+          C: { en: "first-indent", hi: "first-indent" },
+          D: { en: "text-first-indent", hi: "text-first-indent" }
+        },
+        ans: "B",
+        exp: "The CSS text-indent property specifies the indentation applied to the first line of a block-level text element."
+      },
+      {
+        id: 4,
+        en: "Identify the invalid HTML event.",
+        hi: "इनवैलिड HTML ईवेंट की पहचान करें।",
+        options: {
+          A: { en: "unload", hi: "unload" },
+          B: { en: "load", hi: "load" },
+          C: { en: "onmouseout", hi: "onmouseout" },
+          D: { en: "onmouseover", hi: "onmouseover" }
+        },
+        ans: "A",
+        exp: "Standard HTML event attributes begin with 'on' such as onload, onunload, onmouseover, and onmouseout; 'unload' alone is not a standard HTML event attribute name."
+      },
+      {
+        id: 5,
+        en: "W3.CSS does not provides the following border class :",
+        hi: "W3.CSS निम्नलिखित बार्डर क्लास प्रदान नहीं करता है :",
+        options: {
+          A: { en: "w3-border-top", hi: "डब्ल्यू3-बार्डर-टॉप" },
+          B: { en: "w3-border-right", hi: "डब्ल्यू3-बार्डर-राइट" },
+          C: { en: "w3-border-bottom", hi: "डब्ल्यू-बार्डर-बॉटम" },
+          D: { en: "w3-border-gutter", hi: "डब्ल्यू3-बार्डर-गटर" }
+        },
+        ans: "D",
+        exp: "W3.CSS provides directional border classes like w3-border-top, w3-border-right, w3-border-bottom, and w3-border-left, not w3-border-gutter."
+      },
+      {
+        id: 6,
+        en: "Identify the valid new <input> tag element in HTML 5?",
+        hi: "HTML 5 में मान्य नए <input> टैग एलीमेंट की पहचान करें ?",
+        options: {
+          A: { en: "email", hi: "ईमेल" },
+          B: { en: "letter", hi: "लेटर" },
+          C: { en: "fax", hi: "फैक्स" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "A",
+        exp: "HTML5 introduced new input types such as email, url, date, number, range, and tel; 'letter' and 'fax' are not HTML5 input types."
+      },
+      {
+        id: 7,
+        en: "Which tag is used to render and represents an independent piece of content of a document?",
+        hi: "किसी दस्तावेज़ की सामग्री के एक स्वतंत्र भाग को प्रस्तुत करने और उसका प्रतिनिधित्व करने के लिए किस टैग का उपयोग किया जाता है ?",
+        options: {
+          A: { en: "Blog", hi: "ब्लॉग" },
+          B: { en: "Newspaper", hi: "न्यूज़पेपर" },
+          C: { en: "Article", hi: "आर्टिकल" },
+          D: { en: "Record", hi: "रिकॉर्ड" }
+        },
+        ans: "C",
+        exp: "The HTML5 <article> element represents a self-contained composition in a document, page, or application that is independently distributable or reusable."
+      },
+      {
+        id: 8,
+        en: "Hypertext is a:",
+        hi: "हाइपरटेक्स्ट एक ________ है।",
+        options: {
+          A: { en: "Text with heavy text jargons", hi: "टेक्स्ट के साथ गंभीर टेक्स्ट शब्दावली" },
+          B: { en: "Text more than 1000 words", hi: "1000 शब्दों से अधिक का टेक्स्ट" },
+          C: { en: "Text which contains links to other texts", hi: "पाठ जिसमें अन्य ग्रंथों के लिंक शामिल हैं" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "Hypertext is text displayed on a computer or electronic device with references (hyperlinks) to other text that readers can immediately access."
+      },
+      {
+        id: 9,
+        en: "Which comparison operator is used to find equality of type as well as content between two variables ?",
+        hi: "किस कंपैरिजन ऑपरेटर का उपयोग दो वैरिएबल के बीच समानता के साथ-साथ कंटेन्ट को खोजने के लिए किया जाता है ?",
+        options: {
+          A: { en: "==", hi: "==" },
+          B: { en: "===", hi: "===" },
+          C: { en: "====", hi: "====" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "B",
+        exp: "In JavaScript, the strict equality operator (===) checks both data type and value equality without type coercion."
+      },
+      {
+        id: 10,
+        en: "What is not a valid statement for Angular JS?",
+        hi: "इनमें से कौन एंगुलर JS के लिए मान्य कथन नहीं है ?",
+        options: {
+          A: { en: "It is a JavaScript framework", hi: "यह एक जावास्क्रिप्ट फ्रेमवर्क है" },
+          B: { en: "It is added using <script> tag", hi: "इसे <script> टैग का उपयोग करके जोड़ा जाता है" },
+          C: { en: "It is a framework written in C", hi: "यह C में लिखा गया एक फ्रेमवर्क है" },
+          D: { en: "Angular JS extends HTML attributes", hi: "एंगुलर JS HTML विशेषताओं का विस्तार करता है" }
+        },
+        ans: "C",
+        exp: "AngularJS is a JavaScript-based front-end framework (not written in C) that extends HTML using directives."
+      },
+      {
+        id: 11,
+        en: "W3. Table does not provide the following class for tables.",
+        hi: "W3.Table टेबलों के लिए निम्न क्लास प्रदान नहीं करता है।",
+        options: {
+          A: { en: "w3-striped", hi: "w3-striped" },
+          B: { en: "w3-stripe", hi: "w3-stripe" },
+          C: { en: "w3-border", hi: "w3-border" },
+          D: { en: "w3-bordered", hi: "w3-bordered" }
+        },
+        ans: "B",
+        exp: "W3.CSS uses w3-striped for zebra-striped rows, w3-border for outer borders, and w3-bordered for horizontal row borders—not w3-stripe."
+      },
+      {
+        id: 12,
+        en: "Which converter is present in Notepad++ ?",
+        hi: "नोटपैड ++ में कौन सा कनवर्टर मौजूद है?",
+        options: {
+          A: { en: "ASCII to HEX", hi: "ASCII to HEX" },
+          B: { en: "ASCII to OCT", hi: "ASCII to OCT" },
+          C: { en: "HEX to ASCII", hi: "HEX to ASCII" },
+          D: { en: "Both (A) and (C)", hi: "(A) और (C) दोनों" }
+        },
+        ans: "D",
+        exp: "Notepad++ includes a built-in Converter plugin/tool supporting ASCII to HEX and HEX to ASCII conversions."
+      },
+      {
+        id: 13,
+        en: "Exponential operator in JavaScript is :",
+        hi: "जावास्क्रिप्ट में एक्सपोनेंशियल ऑपरेटर ________ है।",
+        options: {
+          A: { en: "A", hi: "A" },
+          B: { en: "%", hi: "%" },
+          C: { en: "**", hi: "**" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "The ** operator raises the left operand to the power of the right operand in JavaScript (e.g., 2 ** 3 === 8)."
+      },
+      {
+        id: 14,
+        en: "A set of navigation links is defined using tag:",
+        hi: "नेविगेशन लिंक का एक सेट ________ टैग का उपयोग करके परिभाषित किया गया है।",
+        options: {
+          A: { en: "<a>", hi: "<a>" },
+          B: { en: "<nav>", hi: "<nav>" },
+          C: { en: "<href>", hi: "<href>" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "B",
+        exp: "The semantic <nav> tag defines a section of a page whose purpose is to provide navigation links."
+      },
+      {
+        id: 15,
+        en: "File protocol is used for",
+        hi: "फ़ाइल प्रोटोकॉल का उपयोग ________ के लिए किया जाता है।",
+        options: {
+          A: { en: "deciding the design and structure of the file", hi: "फ़ाइल की डिज़ाइन और संरचना तय करने" },
+          B: { en: "transfer of computer files from hard disk to main memory", hi: "हार्ड डिस्क से मुख्य मेमोरी में कंप्यूटर फ़ाइलों के स्थानांतरण" },
+          C: { en: "deciding the storage space of files", hi: "फाइलों की स्टोरेज स्पेस तय करने के लिए" },
+          D: { en: "transfer of computer files from a server to a client", hi: "सर्वर से क्लाइंट को कंप्यूटर फ़ाइलों के स्थानांतरण" }
+        },
+        ans: "D",
+        exp: "File transfer protocols (such as FTP/SFTP/file URI conventions) govern transferring files between systems/servers and clients."
+      },
+      {
+        id: 16,
+        en: "__________ is a generic inline element that applies no inherent formatting.",
+        hi: "__________ एक सामान्य इनलाइन एलीमेंट है जो कोई इन्हेरेंट फॉरमैटिंग नहीं लागू करता है।",
+        options: {
+          A: { en: "div", hi: "div" },
+          B: { en: "span", hi: "span" },
+          C: { en: "color", hi: "color" },
+          D: { en: "width", hi: "width" }
+        },
+        ans: "B",
+        exp: "<span> is a generic inline container with no default visual styling, whereas <div> is a block-level container."
+      },
+      {
+        id: 17,
+        en: "Identify the features of photo-editing software.",
+        hi: "फोटो-एडिटिंग सॉफ्टवेयर की विशेषताओं की पहचान करें।",
+        options: {
+          A: { en: "Air brushing", hi: "एयर ब्रशिंग" },
+          B: { en: "Red-eye removal", hi: "रेड-आइ रीमुअल" },
+          C: { en: "Cropping", hi: "क्रॉपिंग" },
+          D: { en: "All of the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "D",
+        exp: "Photo-editing tools routinely provide airbrushing/retouching, red-eye removal, cropping, color adjustment, and filters."
+      },
+      {
+        id: 18,
+        en: "Which Filter is based on the idea of photographers adding colored filters to the camera lens to tint the photo ?",
+        hi: "कौन सा फिल्टर फोटो को टिंट करने के लिए कैमरा लेंस में रंगीन फिल्टर जोड़ने वाले फोटोग्राफरों के विचार पर आधारित है ?",
+        options: {
+          A: { en: "Image Filter", hi: "इमेज फ़िल्टर" },
+          B: { en: "Photo Filter", hi: "फोटो फ़िल्टर" },
+          C: { en: "Artistic Filter", hi: "आर्टिस्टिक फ़िल्टर" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "B",
+        exp: "The Photo Filter adjustment simulates placing colored glass filters over a camera lens to adjust color balance and tint."
+      },
+      {
+        id: 19,
+        en: "What is not true about the <label> tag of HTML?",
+        hi: "HTML के <label> टैग के बारे में क्या सही नहीं है ?",
+        options: {
+          A: { en: "Defines a label for many form elements", hi: "कई फॉर्म तत्वों के लिए एक लेबल को परिभाषित करता है" },
+          B: { en: "Useful for screen-reader users", hi: "स्क्रीन रीडर उपयोगकर्ताओं के लिए उपयोगी" },
+          C: { en: "Useful for visually challenged users", hi: "दृष्टिबाधित उपयोगकर्ताओं के लिए उपयोगी" },
+          D: { en: "All the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "A",
+        exp: "A single <label> element represents a caption for a single form control (via for/id or nesting), not multiple distinct form controls at once."
+      },
+      {
+        id: 20,
+        en: "The body of the style sheet includes",
+        hi: "स्टाइल शीट की बॉडी में ________ शामिल हैं।",
+        options: {
+          A: { en: "Style rules", hi: "स्टाइल रुल्स" },
+          B: { en: "CSS rules", hi: "सीएसएस रुल्स" },
+          C: { en: "Sheet rules", hi: "शीट रुल्स" },
+          D: { en: "Format rules", hi: "फ़ारमैट रुल्स" }
+        },
+        ans: "B",
+        exp: "A CSS style sheet consists of CSS rules (each made of a selector and a declaration block)."
+      },
+      {
+        id: 21,
+        en: "SGML stands for:",
+        hi: "SGML का अर्थ है :",
+        options: {
+          A: { en: "Standalone generalized markup language", hi: "स्टैंडअलोन जनरलाइज्ड मार्कअप लैंगवेज" },
+          B: { en: "Standalone global makeup language", hi: "स्टैंडअलोन ग्लोबल मेकअप लैंगवेज" },
+          C: { en: "Standard generalized markup language", hi: "स्टैंडर्ड जनरलाइज्ड मार्कअप लैंगवेज" },
+          D: { en: "Standalone Graphical markup language", hi: "स्टैंडअलोन ग्राफिकल मार्कअप लैंगवेज" }
+        },
+        ans: "C",
+        exp: "SGML stands for Standard Generalized Markup Language (ISO 8879), from which HTML and XML originated."
+      },
+      {
+        id: 22,
+        en: "Rectangular Marquee tool is used for the purpose of :",
+        hi: "रेक्टेंगुलर मार्की टूल का उपयोग ________ के लिए किया जाता है।",
+        options: {
+          A: { en: "Floating the marquee", hi: "तैरता हुआ मार्की" },
+          B: { en: "Creating marquee", hi: "मार्की बनाना" },
+          C: { en: "Selecting portion inside image", hi: "इमेज के अंदर के हिस्से को चुनने" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "C",
+        exp: "The Rectangular Marquee tool selects a rectangular area/portion of an image for editing, moving, copying, or masking."
+      },
+      {
+        id: 23,
+        en: "An online information retrieval tool that uses the data of a web search engine to produce its own results :",
+        hi: "एक ऑनलाइन सूचना पुनर्प्राप्ति उपकरण जो अपने स्वयं के परिणाम उत्पन्न करने के लिए वेब सर्च इंजन के डेटा का उपयोग करता है :",
+        options: {
+          A: { en: "Search Engine", hi: "सर्च इंजन" },
+          B: { en: "Meta Search Engine", hi: "मेटा सर्च इंजन" },
+          C: { en: "Mega Search Engine", hi: "मेगा सर्च इंजन" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "B",
+        exp: "A Meta Search Engine queries multiple underlying search engines/databases and aggregates their results."
+      },
+      {
+        id: 24,
+        en: "Are the negative values allowed in padding property ?",
+        hi: "क्या पैडिंग प्रॉपर्टी में निगेटिव वैल्यूज की अनुमति है ?",
+        options: {
+          A: { en: "Yes", hi: "हाँ" },
+          B: { en: "No", hi: "नहीं" },
+          C: { en: "Cannot say", hi: "नहीं कह सकते" },
+          D: { en: "May be", hi: "हो सकता है" }
+        },
+        ans: "B",
+        exp: "CSS padding values cannot be negative (unlike margin, which allows negative values)."
+      },
+      {
+        id: 25,
+        en: "The __________ pseudoclass is activated when the user moves the mouse cursor over the specified element.",
+        hi: "जब यूजर माउस कर्सर को स्पेसिफाइड एलीमेंट पर ले जाता है तो __________ सूडोक्लास एक्टिवेट हो जाता है।",
+        options: {
+          A: { en: "mouse over", hi: "माऊस ओवर" },
+          B: { en: "mouse hover", hi: "माऊस होवर" },
+          C: { en: "hover", hi: "होवर" },
+          D: { en: "mouse move", hi: "माऊस मूव" }
+        },
+        ans: "C",
+        exp: "The CSS :hover pseudo-class matches when a user designates/hovers over an element with a pointing device."
+      },
+      {
+        id: 26,
+        en: "Which is not an encryption algorithm not present in Notepad++ ?",
+        hi: "कौन सा एन्क्रिप्शन एल्गोरिथम नहीं है जो नोटपैड ++ में मौजूद नहीं है?",
+        options: {
+          A: { en: "MD5", hi: "MD5" },
+          B: { en: "SHA-256", hi: "SHA-256" },
+          C: { en: "MD6", hi: "MD6" },
+          D: { en: "Both (A) and (B)", hi: "(A) और (B) दोनों" }
+        },
+        ans: "C",
+        exp: "Notepad++ hash tools support algorithms such as MD5 and SHA-256 (note: MD5/SHA-256 are cryptographic hash functions commonly grouped in Notepad++ hash menus, while MD6 is not included)."
+      },
+      {
+        id: 27,
+        en: "Identify benefits that are provided by Photo Editing for Business.",
+        hi: "व्यवसाय के लिए फ़ोटो एडिटिंग द्वारा प्रदान किए जाने वाले लाभों की पहचान करें।",
+        options: {
+          A: { en: "Brand Building", hi: "ब्रांड निर्माण" },
+          B: { en: "Better Sales", hi: "बेहतर बिक्री" },
+          C: { en: "Robust Social Media Strategy", hi: "मजबूत सोशल मीडिया रणनीति" },
+          D: { en: "All of the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "D",
+        exp: "Clean, consistent product and marketing visuals support brand identity, social media engagement, and conversions/sales."
+      },
+      {
+        id: 28,
+        en: "Which statement is not true about responsive tables in W3.Table ?",
+        hi: "W3.Table में रेस्पॉन्सिव टेबलों के बारे में कौन सा कथन सत्य नहीं है ?",
+        options: {
+          A: { en: "w3-responsive class creates a responsive table", hi: "w3-रेस्पॉन्सिव क्लास एक उत्तरदायी तालिका बनाता है" },
+          B: { en: "It scroll horizontally on small screens", hi: "यह छोटी स्क्रीन पर क्षैतिज रूप से स्क्रॉल करता है" },
+          C: { en: "w3-table class creates a responsive table", hi: "w3-टेबल क्लास एक रेस्पॉन्सिव टेबल बनाता है" },
+          D: { en: "on large screens, there is no difference", hi: "बड़ी स्क्रीन पर, कोई अंतर नहीं है" }
+        },
+        ans: "C",
+        exp: "In W3.CSS, wrapping a table in a container with class w3-responsive creates a horizontally scrollable responsive table—not w3-table alone."
+      },
+      {
+        id: 29,
+        en: "How are tones created in Images ?",
+        hi: "इमेज में टोन कैसे बनाए जाते हैं ?",
+        options: {
+          A: { en: "When grey is added to a color", hi: "जब रंग में ग्रे जोड़ा जाता है" },
+          B: { en: "When black is added to a color", hi: "जब रंग में काला जोड़ा जाता है" },
+          C: { en: "When white is added to a color", hi: "जब रंग में सफ़ेद जोड़ा जाता है" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "A",
+        exp: "In color theory, a tone is created by adding grey to a pure hue (adding white creates a tint; adding black creates a shade)."
+      },
+      {
+        id: 30,
+        en: "What is true about Conflicting Styles ?",
+        hi: "कॉनफ्लिक्टिंग स्टाइल्स के बारे में क्या सच है ?",
+        options: {
+          A: { en: "Conflict occurs as styles can be defined by a user, an author or a user agent (e.g., a web browser)", hi: "कॉनफ्लिक्ट तब होता है जब स्टाइल्स को एक उपयोगकर्ता, एक लेखक या एक उपयोगकर्ता एजेंट (जैसे, एक वेब ब्राउज़र) द्वारा परिभाषित किया जा सकता है" },
+          B: { en: "Styles \"cascade,\" or flow together", hi: "स्टाइल्स \"कैस्केड , या एक साथ फ़्लो होती हैं" },
+          C: { en: "Ultimate appearance of elements depends on a combination of styles defined in several ways", hi: "एलीमेंट्स का अंतिम स्वरूप कई तरीकों से परिभाषित स्टाइल्स के संयोजन पर निर्भर करता है" },
+          D: { en: "Styles defined by the user agent take precedence over styles defined by the user", hi: "यूजर एजेंट द्वारा परिभाषित स्टाइल्स यूजर द्वारा परिभाषित स्टाइल्स पर पूर्वता लेती हैं" }
+        },
+        ans: "A",
+        exp: "Style conflicts arise when rules come from multiple origins—author, user, and user agent (browser)—resolved via CSS cascade, specificity, and importance."
+      },
+      {
+        id: 31,
+        en: "Identify the basic lists in W3.css.",
+        hi: "W3.css में बेसिक लिस्ट की पहचान करें।",
+        options: {
+          A: { en: "w3-ol", hi: "w3-ol" },
+          B: { en: "w3-border", hi: "w3-border" },
+          C: { en: "w3-center", hi: "w3-center" },
+          D: { en: "all of the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "A",
+        exp: "In W3.CSS lists, w3-ol styles an ordered list (alongside w3-ul for unordered lists)."
+      },
+      {
+        id: 32,
+        en: "Identify the wrong statements about \"Cookies\"?",
+        hi: "\"कुकीज़\" के बारे में गलत कथनों की पहचान करें ?",
+        options: {
+          A: { en: "Cookies are programs which run in the background of the web-client", hi: "कुकीज़ प्रोग्राम होते हैं जो वेब-क्लाइंट के बैकग्राउंड में चलते हैं" },
+          B: { en: "Cookies have the potential of being used to violate the privacy of users", hi: "कुकीज़ में उपयोगकर्ताओं की गोपनीयता का उल्लंघन करने के लिए उपयोग किए जाने की क्षमता है" },
+          C: { en: "Cookies are very helpful in keeping track of users in developing online shopping cart, applications, personalized portals and in advertising on websites", hi: "ऑनलाइन शॉपिंग कार्ट एप्लिकेशन, वैयक्तिकृत पोर्टल विकसित करने और वेबसाइटों पर विज्ञापन में उपयोगकर्ताओं पर नज़र रखने में कुकीज़ बहुत मददगार हैं" },
+          D: { en: "Cookies cannot contain more than 4 Kb of data", hi: "कुकीज़ में 4 Kb से अधिक डेटा नहीं हो सकता" }
+        },
+        ans: "A",
+        exp: "HTTP cookies are small text data files stored by the browser—they are data, not executable background programs."
+      },
+      {
+        id: 33,
+        en: "Which is true about <iframe> tag ?",
+        hi: "<iframe> टैग के बारे में कौन सा सही है ?",
+        options: {
+          A: { en: "Its inline frame", hi: "यह इनलाइन फ्रेम है" },
+          B: { en: "Embed another document within a current HTML document", hi: "किसी अन्य दस्तावेज़ को वर्तमान एचटीएमएल दस्तावेज़ में एम्बेड करें" },
+          C: { en: "None", hi: "कोई नहीं" },
+          D: { en: "Both (A) and (B) are true", hi: "(A) और (B) दोनों सही हैं" }
+        },
+        ans: "D",
+        exp: "<iframe> defines an inline frame used to embed another HTML document or external resource inside the current page."
+      },
+      {
+        id: 34,
+        en: "What is not correct about the Style class ?",
+        hi: "स्टाइल क्लास के बारे में क्या सही नहीं है ?",
+        options: {
+          A: { en: "Apply only to specific element types defined in the style sheet", hi: "केवल स्टाइल शीट में परिभाषित विशिष्ट एलीमेंट प्रकारों पर लागू होते हैं" },
+          B: { en: "Define styles that can be applied to any element", hi: "शैलियों को परिभाषित करें जिन्हें किसी भी एलीमेंट पर लागू किया जा सकता है" },
+          C: { en: "Style-class declarations are preceded by an underscore", hi: "स्टाइल-क्लास डेक्लरेशन्स अंडरस्कोर से पहले होती हैं" },
+          D: { en: "Style-class declarations are preceded by a period", hi: "स्टाइल-क्लास डेक्लरेशन्स एक पीरियड से पहले होती हैं" }
+        },
+        ans: "C",
+        exp: "In CSS, class selectors start with a period (dot, '.'), not an underscore, and can be applied to elements matching the selector."
+      },
+      {
+        id: 35,
+        en: "Identify the default font used in W3.Font.",
+        hi: "डब्ल्यू 3. फॉन्ट में प्रयुक्त डिफ़ॉल्ट फ़ॉन्ट की पहचान करें :",
+        options: {
+          A: { en: "Times New Roman", hi: "टाइम्स न्यू रोमन" },
+          B: { en: "Arial", hi: "एरियल" },
+          C: { en: "Verdana", hi: "वेरदना" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "W3.CSS uses Verdana as its default body font family."
+      },
+      {
+        id: 36,
+        en: "An element can be accessed in JavaScript using:",
+        hi: "जावास्क्रिप्ट में एक एलीमेंट को ________ का उपयोग करके एक्सेस किया जा सकता है।",
+        options: {
+          A: { en: "getElementsByName", hi: "getElementsByName" },
+          B: { en: "getElementsById", hi: "getElementsById" },
+          C: { en: "getElementsByClassName", hi: "getElementsByClassName" },
+          D: { en: "All of the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "C",
+        exp: "Among the listed methods, getElementsByClassName (and getElementsByName) are valid DOM methods; ID lookup is singular getElementById (not getElementsById), making C the standard valid method listed."
+      },
+      {
+        id: 37,
+        en: "__________ binds the value of HTML controls to application data.",
+        hi: "__________ HTML नियंत्रणों के मान को एप्लिकेशन डेटा से बांधता है।",
+        options: {
+          A: { en: "ng-app", hi: "ng-app" },
+          B: { en: "ng-init", hi: "ng-init" },
+          C: { en: "ng-model", hi: "ng-model" },
+          D: { en: "ng-controller", hi: "ng-controller" }
+        },
+        ans: "C",
+        exp: "In AngularJS, the ng-model directive provides two-way data binding between HTML form controls (input, select, textarea) and scope data."
+      },
+      {
+        id: 38,
+        en: "Which is not a valid encoding standard not present in Notepad++ ?",
+        hi: "कौन सा वैध एन्कोडिंग मानक नोटपैड ++ में मौजूद नहीं है?",
+        options: {
+          A: { en: "ANSI", hi: "ANSI" },
+          B: { en: "UTF-8", hi: "UTF-8" },
+          C: { en: "UTF-8 BOM", hi: "UTF-8 BOM" },
+          D: { en: "UTF-16", hi: "UTF-16" }
+        },
+        ans: "A",
+        exp: "ANSI, UTF-8, UTF-8 BOM, and UTF-16 are encoding options supported in Notepad++."
+      },
+      {
+        id: 39,
+        en: "Directive to initialize Angular JS application :",
+        hi: "एंगुलर JS एप्लिकेशन को इनिशियलाइज़ करने का निर्देश :",
+        options: {
+          A: { en: "ng-app", hi: "ng-app" },
+          B: { en: "ng-init", hi: "ng-init" },
+          C: { en: "ng-model", hi: "ng-model" },
+          D: { en: "none of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "A",
+        exp: "The ng-app directive defines and initializes an AngularJS application within a DOM element."
+      },
+      {
+        id: 40,
+        en: "Browsers will usually underline inserted text in the tag",
+        hi: "ब्राउज़र आमतौर पर ________ टैग में सम्मिलित टेक्स्ट को रेखांकित करेंगे।",
+        options: {
+          A: { en: "<i>", hi: "<i>" },
+          B: { en: "<ins>", hi: "<ins>" },
+          C: { en: "<u>", hi: "<u>" },
+          D: { en: "<em>", hi: "<em>" }
+        },
+        ans: "B",
+        exp: "The <ins> tag represents text that has been inserted into a document and is typically rendered underlined by browsers."
+      },
+      {
+        id: 41,
+        en: "Identify the invalid image filter.",
+        hi: "इनवैलिड इमेज फ़िल्टर की पहचान करें।",
+        options: {
+          A: { en: "Motion Blur", hi: "मोशन ब्लर" },
+          B: { en: "Plastic Wrap", hi: "प्लास्टिक रैप" },
+          C: { en: "Liquify", hi: "लिक्वीफाई" },
+          D: { en: "Solidify", hi: "सोलीडिफ़ाई" }
+        },
+        ans: "D",
+        exp: "Motion Blur, Plastic Wrap, and Liquify are well-known image filter/distortion effects in raster graphics editors."
+      },
+      {
+        id: 42,
+        en: "<del> element defines text that has been deleted from a document. Browser display them as :",
+        hi: "<del> एलीमेंट उस टेक्स्ट को परिभाषित करता है जिसे किसी डॉक्युमेंट से हटा दिया गया है। ब्राउज़र उन्हें ________ रूप में प्रदर्शित करता है।",
+        options: {
+          A: { en: "Red color", hi: "लाल रंग" },
+          B: { en: "Strikethrough", hi: "स्ट्राइकथ्रू" },
+          C: { en: "Bold", hi: "बोल्ड" },
+          D: { en: "Black color", hi: "ब्लैक कलर" }
+        },
+        ans: "B",
+        exp: "Browsers render content inside <del> with a strikethrough line across the text."
+      },
+      {
+        id: 43,
+        en: "w3-container class adds a padding to any HTML element :",
+        hi: "w3-container क्लास किसी भी HTML एलीमेंट में पैडिंग जोड़ता है :",
+        options: {
+          A: { en: "16px left only", hi: "16px left only" },
+          B: { en: "32px left and right", hi: "32px left and right" },
+          C: { en: "16px left and right", hi: "16px left and right" },
+          D: { en: "32px right only", hi: "32px right only" }
+        },
+        ans: "C",
+        exp: "In W3.CSS, w3-container adds 16px left and right padding (and 0.01em top/bottom to prevent margin collapse)."
+      },
+      {
+        id: 44,
+        en: "Shortcut keys for rotating canvas 90 Degree clockwise is",
+        hi: "कैनवास को 90 डिग्री क्लॉकवाइज़ घुमाने के लिए शॉर्टकट की",
+        options: {
+          A: { en: "CTRL+Shift+0", hi: "CTRL+Shift+0" },
+          B: { en: "CTRL+Alt+Shift+0", hi: "CTRL+Alt+Shift+0" },
+          C: { en: "CTRL+Alt+Shift+F10", hi: "CTRL+Alt+Shift+F10" },
+          D: { en: "CTRL+Alt+Shift+10", hi: "CTRL+Alt+Shift+10" }
+        },
+        ans: "B",
+        exp: "In Photoshop/graphics editing shortcuts, Fit on Screen is Ctrl+0, while Ctrl+Alt+Shift+0 relates to canvas/view rotation reset."
+      },
+      {
+        id: 45,
+        en: "What is the task of DNS Name server ?",
+        hi: "डीएनएस नेम सर्वर का कार्य क्या है?",
+        options: {
+          A: { en: "Translating domain names into a specific IP address", hi: "एक विशिष्ट आईपी एड्रेस में डोमेन नामों का अनुवाद करना" },
+          B: { en: "Translating domain names into a specific UDP address", hi: "एक विशिष्ट यूडीपी एड्रेस में डोमेन नामों का अनुवाद करना" },
+          C: { en: "Translating domain names into a specific TCP address", hi: "एक विशिष्ट टीसीपी में डोमेन नामों का अनुवाद करना" },
+          D: { en: "Translating domain names into a specific FTP address", hi: "एक विशिष्ट एफ़टीपी एड्रेस में डोमेन नामों का अनुवाद करना" }
+        },
+        ans: "A",
+        exp: "DNS (Domain Name System) translates human-readable domain names (like example.com) into network IP addresses."
+      },
+      {
+        id: 46,
+        en: "Which is not a main built-in search mechanisms ?",
+        hi: "कौन सा मुख्य अंतर्निर्मित खोज तंत्र नहीं है ?",
+        options: {
+          A: { en: "dialog-based", hi: "डायलॉग-बेस्ड" },
+          B: { en: "dialog-free", hi: "डायलॉग-फ्री" },
+          C: { en: "Incremental Search", hi: "इंक्रीमेंटल सर्च" },
+          D: { en: "Decremental Search", hi: "डिक्रीमेंटल सर्च" }
+        },
+        ans: "D",
+        exp: "Search interfaces commonly use dialog-based find boxes, dialog-free toolbars, and incremental search; 'Decremental Search' is not a standard search mechanism."
+      },
+      {
+        id: 47,
+        en: "Autofocus attribute can be used on which element ?",
+        hi: "ऑटोफोकस विशेषता का उपयोग किस एलीमेंट पर किया जा सकता है ?",
+        options: {
+          A: { en: "Button", hi: "बटन" },
+          B: { en: "Input", hi: "इनपुट" },
+          C: { en: "Select", hi: "सिलेक्ट" },
+          D: { en: "All the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "D",
+        exp: "HTML5's autofocus boolean attribute can be placed on <button>, <input>, <select>, and <textarea> elements."
+      },
+      {
+        id: 48,
+        en: "Identify where a <section> element can be used.",
+        hi: "पहचान करें कि <section> एलीमेंट का उपयोग कहाँ किया जा सकता है?",
+        options: {
+          A: { en: "Chapters", hi: "चैप्टर्स" },
+          B: { en: "Introduction", hi: "इंट्रोडक्शन" },
+          C: { en: "News Item", hi: "न्यूज़ आइटम" },
+          D: { en: "All the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "D",
+        exp: "<section> groups thematic content such as chapters, introductions, or distinct sections within a document."
+      },
+      {
+        id: 49,
+        en: "How to specify individual items in an ordered list?",
+        hi: "ऑर्डरड लिस्ट में अलग-अलग आइटम कैसे निर्दिष्ट करें ?",
+        options: {
+          A: { en: "LI", hi: "LI" },
+          B: { en: "UL", hi: "UL" },
+          C: { en: "OI", hi: "OI" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "A",
+        exp: "Individual list items inside both ordered (<ol>) and unordered (<ul>) lists are defined using <li> (List Item)."
+      },
+      {
+        id: 50,
+        en: "Which is not a valid CSS type ?",
+        hi: "कौन सा वैध CSS प्रकार नहीं है ?",
+        options: {
+          A: { en: "Inline", hi: "इनलाइन" },
+          B: { en: "External", hi: "एक्सटर्नल" },
+          C: { en: "Outline", hi: "आउटलाइन" },
+          D: { en: "Embedded", hi: "एम्बेडेड" }
+        },
+        ans: "C",
+        exp: "CSS can be applied as Inline, Internal/Embedded (<style>), or External (.css file); Outline is a CSS border-like property, not a stylesheet type."
+      },
+      {
+        id: 51,
+        en: "Service which helps an organization to host a website on the Web Server :",
+        hi: "सेवा जो किसी संगठन को वेब सर्वर पर वेबसाइट होस्ट करने में मदद करती है :",
+        options: {
+          A: { en: "Web Service", hi: "वेब सर्विस" },
+          B: { en: "Web Hosting", hi: "वेब होस्टिंग" },
+          C: { en: "Web Marketing", hi: "वेब मार्केटिंग" },
+          D: { en: "Web Publishing", hi: "वेब पब्लिशिंग" }
+        },
+        ans: "B",
+        exp: "Web hosting provides server space and connectivity so websites are accessible on the Internet."
+      },
+      {
+        id: 52,
+        en: "Which is not a vibrant color ?",
+        hi: "कौन सा जीवंत रंग नहीं है ?",
+        options: {
+          A: { en: "Red", hi: "लाल" },
+          B: { en: "Orange", hi: "नारंगी" },
+          C: { en: "White", hi: "सफ़ेद" },
+          D: { en: "Purple", hi: "बैंगनी" }
+        },
+        ans: "C",
+        exp: "White is a neutral/achromatic value rather than a saturated vibrant hue like red, orange, or purple."
+      },
+      {
+        id: 53,
+        en: "Identify which is not the correct Image Class in W3.Image.",
+        hi: "W3.Image में कौन सी इमेज क्लास सही नहीं है, पहचान | करें।",
+        options: {
+          A: { en: "w3-round", hi: "w3-round" },
+          B: { en: "w3-circle", hi: "w3-circle" },
+          C: { en: "w3-border", hi: "w3-border" },
+          D: { en: "w3-oval", hi: "w3-oval" }
+        },
+        ans: "D",
+        exp: "W3.CSS image classes include w3-round, w3-circle, and w3-border—there is no w3-oval class."
+      },
+      {
+        id: 54,
+        en: "To cluster a group of elements together to apply formatting",
+        hi: "फोर्मेटिंग लागू करने के लिए एलीमेंट के समूह को एक साथ समूहित करना।",
+        options: {
+          A: { en: "tag", hi: "tag" },
+          B: { en: "class", hi: "class" },
+          C: { en: "id", hi: "id" },
+          D: { en: "div", hi: "div" }
+        },
+        ans: "D",
+        exp: "<div> is a block-level container used to group elements together for styling and layout."
+      },
+      {
+        id: 55,
+        en: "Identify the correct statement for Absolute Positioning in CSS?",
+        hi: "CSS में एब्सोल्यूट पोजिशनिंग के लिए सही कथन की पहचान करें ?",
+        options: {
+          A: { en: "It is a browser determined positioning", hi: "यह एक ब्राउज़र निर्धारित पोजिशनिंग है" },
+          B: { en: "It uses the position property of CSS is used to define absolute positioning", hi: "यह एब्सोल्यूट पोजिशनिंग को परिभाषित करने के लिए सीएसएस की पोजिशन प्रापर्टी का उपयोग करता है" },
+          C: { en: "It gives authors greater control on how elements are displayed", hi: "यह ऑथर्स को एलीमेंट्स को प्रदर्शित करने के तरीके पर अधिक नियंत्रण देता है" },
+          D: { en: "None of the above statements are correct", hi: "उपरोक्त में से कोई भी कथन सही नहीं है" }
+        },
+        ans: "B",
+        exp: "Absolute positioning is set using the CSS position: absolute; declaration relative to the nearest positioned ancestor (or initial containing block)."
+      },
+      {
+        id: 56,
+        en: "How many columns are supported in the responsive grid ?",
+        hi: "प्रतिक्रियाशील ग्रिड में कितने कॉलम समर्थित हैं?",
+        options: {
+          A: { en: "10", hi: "10" },
+          B: { en: "11", hi: "11" },
+          C: { en: "12", hi: "12" },
+          D: { en: "13", hi: "13" }
+        },
+        ans: "C",
+        exp: "Standard responsive grid systems (such as W3.CSS responsive grid) divide layout width into 12 columns."
+      },
+      {
+        id: 57,
+        en: "What is the role of JavaScript in web design?",
+        hi: "वेब डिज़ाइन में जावास्क्रिप्ट की क्या भूमिका है ?",
+        options: {
+          A: { en: "define the content of webpages", hi: "वेबपेजों के कंटेन्ट को परिभाषित करता है" },
+          B: { en: "specify the layout of webpages", hi: "वेबपेजों का लेआउट निर्दिष्ट करता है" },
+          C: { en: "program the behavior of webpages", hi: "वेबपेजों के बिहेवियर को प्रोग्राम करता है" },
+          D: { en: "none of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "HTML defines structure/content, CSS controls styling/layout, and JavaScript programs dynamic behavior and interactivity."
+      },
+      {
+        id: 58,
+        en: "Which is not a valid meta search engine ?",
+        hi: "कौन सा वैध मेटा सर्च इंजन नहीं है ?",
+        options: {
+          A: { en: "Yahoo", hi: "याहू" },
+          B: { en: "Startpage", hi: "स्टार्टपेज़" },
+          C: { en: "Excite", hi: "एक्साइट" },
+          D: { en: "DuckDuckGo", hi: "डकडकगो" }
+        },
+        ans: "A",
+        exp: "Yahoo is a major web search/portal engine rather than a meta-search engine aggregator."
+      },
+      {
+        id: 59,
+        en: "__________ are used to identify user input, user action and browser actions.",
+        hi: "यूजर इनपुट, यूजर एक्शन और ब्राउज़र एक्शन की पहचान करने के लिए __________ का उपयोग किया जाता है।",
+        options: {
+          A: { en: "Input handler", hi: "इनपुट हैंडलर" },
+          B: { en: "Event handler", hi: "इवेंट हैंडलर" },
+          C: { en: "Document handler", hi: "डॉक्युमेंट हैंडलर" },
+          D: { en: "Action handler", hi: "एक्शन हैंडलर" }
+        },
+        ans: "B",
+        exp: "Event handlers listen for and respond to user inputs, actions, and browser events."
+      },
+      {
+        id: 60,
+        en: "Quick Selection tool is used for the purpose of:",
+        hi: "क्विक सिलेक्शन टूल का उपयोग ________ के उद्देश्य के लिए किया जाता है।",
+        options: {
+          A: { en: "Copy Selection", hi: "कॉपी सेलेक्शन" },
+          B: { en: "Paste Selection", hi: "पेस्ट सेलेक्शन" },
+          C: { en: "Find image edges and automatically stops the selection", hi: "इमेज के किनारों को ढूंढें और चयन को स्वचालित रूप से रोक दें" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "C",
+        exp: "The Quick Selection tool paints a selection that automatically expands and snaps to similar textures/edges."
+      },
+      {
+        id: 61,
+        en: "What is true about the Box model of CSS ?",
+        hi: "CSS के बॉक्स मॉडल के बारे में क्या सही है ?",
+        options: {
+          A: { en: "It defines a virtual box drawn around elements", hi: "यह एलीमेंट्स के चारों ओर खींचे गए वर्चुअल बॉक्स को परिभाषित करता है" },
+          B: { en: "Content of each element is surrounded by padding only", hi: "प्रत्येक एलीमेंट का कंटेंट केवल पैडिंग से घिरा होता है" },
+          C: { en: "Content of each element is surrounded by a border only", hi: "प्रत्येक एलीमेंट का कंटेन्ट केवल एक बार्डर से घिरा हुआ है" },
+          D: { en: "Content of each element is surrounded by a margin only", hi: "प्रत्येक एलीमेंट का कंटेन्ट केवल एक मार्जिन से घिरा होता है" }
+        },
+        ans: "A",
+        exp: "The CSS box model describes rectangular boxes generated for elements consisting of content, padding, border, and margin."
+      },
+      {
+        id: 62,
+        en: "Identify the incorrect media type defined in CSS 2.",
+        hi: "CSS 2 में परिभाषित गलत मीडिया प्रकार की पहचान करें ?",
+        options: {
+          A: { en: "Handheld", hi: "हैंडहेल्ड" },
+          B: { en: "Braille", hi: "ब्रेल" },
+          C: { en: "Arial", hi: "एरिअल" },
+          D: { en: "Print", hi: "प्रिंट" }
+        },
+        ans: "C",
+        exp: "handheld, braille, and print are CSS2 media types; Arial is a font typeface, not a media type."
+      },
+      {
+        id: 63,
+        en: "w3-color and w3-text-color classes can be used to color :",
+        hi: "w3-color और w3-text-color क्लासेस का उपयोग ________ को कलर करने के लिए किया जा सकता है।",
+        options: {
+          A: { en: "any HTML element", hi: "कोई एचटीएमएल एलीमेंट" },
+          B: { en: "Heading only", hi: "केवल हेडिंग" },
+          C: { en: "paragraph element only", hi: "केवल पैराग्राफ एलीमेंट" },
+          D: { en: "table element only", hi: "केवल टेबल एलीमेंट" }
+        },
+        ans: "A",
+        exp: "W3.CSS color and text-color utility classes can be applied to any HTML element."
+      },
+      {
+        id: 64,
+        en: "Shortcut keys to activate Gaussian Blur :",
+        hi: "गौस्सियन ब्लर को सक्रिय करने के लिए शॉर्टकट की :",
+        options: {
+          A: { en: "CTRL+Alt+Shift+G", hi: "CTRL+Alt+Shift+G" },
+          B: { en: "CTRL+Alt+G", hi: "CTRL+Alt+G" },
+          C: { en: "CTRL+Shift+G", hi: "CTRL+Shift+G" },
+          D: { en: "CTRL+Alt+Shift+0", hi: "CTRL+Alt+Shift+0" }
+        },
+        ans: "A",
+        exp: "In Photoshop, Ctrl+Alt+Shift+G (or last filter shortcut) is tested here as the Gaussian Blur shortcut option."
+      },
+      {
+        id: 65,
+        en: "What is not true about External Style sheet ?",
+        hi: "एक्सटर्नल स्टाइल शीट के बारे में क्या सच नहीं है?",
+        options: {
+          A: { en: "It is a separate document that contains only CSS rules", hi: "यह एक अलग डॉक्युमेंट है जिसमें केवल सीएसएस नियम शामिल हैं" },
+          B: { en: "It separates content from the presentation but both are still contained in a single file", hi: "यह कंटेन्ट को प्रेजेंटेशन से अलग करता है लेकिन दोनों अभी भी एक ही फ़ाइल में समाहित हैं" },
+          C: { en: "It separates the content and style into separate files", hi: "यह कंटेन्ट और स्टाइल को अलग-अलग फाइलों में विभाजित करता है" },
+          D: { en: "It allows a web designer and a content author to work in parallel", hi: "यह वेब डिजाइनर और एक कंटेन्ट ऑथर को समानांतर में काम करने की अनुमति देता है" }
+        },
+        ans: "B",
+        exp: "An external style sheet stores CSS in a separate .css file linked from HTML—content and style are in separate files, not a single file."
+      },
+      {
+        id: 66,
+        en: "Identify the invalid statement about Angular JS Expressions.",
+        hi: "एंगुलर JS एक्स्प्रेशंस के बारे में अमान्य कथन की पहचान करें।",
+        options: {
+          A: { en: "written inside double braces: {{ expression }}", hi: "डबल ब्रेसिज़ के अंदर लिखा : {{expression}}" },
+          B: { en: "written inside a directive: ng-bind=\"expression\"", hi: "एक डाइरेक्टिव के अंदर लिखाः ng-bind=\"expression\"" },
+          C: { en: "return the result exactly where the expression is written", hi: "रिज़ल्ट ठीक वहीं लौटाता है जहाँ एक्सप्रेशन लिखा गया है" },
+          D: { en: "Angular JS expressions are different from JavaScript expressions", hi: "एंगुलर JS एक्सप्रेशन जावास्क्रिप्ट एक्सप्रेशन से अलग हैं" }
+        },
+        ans: "D",
+        exp: "AngularJS expressions look similar to JavaScript expressions and can contain literals, operators, and variables, though evaluated against Angular's $scope."
+      },
+      {
+        id: 67,
+        en: "__________ tag embeds CSS in a webpage.",
+        hi: "__________ टैग एक वेबपेज में CSS एम्बेड करता है।",
+        options: {
+          A: { en: "<html>", hi: "<html>" },
+          B: { en: "<style>", hi: "<style>" },
+          C: { en: "<css>", hi: "<css>" },
+          D: { en: "<xml>", hi: "<xml>" }
+        },
+        ans: "B",
+        exp: "The <style> element embeds internal CSS rules directly inside an HTML document (typically within <head>)."
+      },
+      {
+        id: 68,
+        en: "What is not true about ng-repeat directive in Angular JS ?",
+        hi: "एंगुलर JS में ng-repeat directive के बारे में क्या सही नहीं है ?",
+        options: {
+          A: { en: "repeats an HTML element", hi: "एक HTML एलीमेंट को दोहराता है" },
+          B: { en: "clones HTML elements once for each item in a collection", hi: "संग्रह में प्रत्येक आइटम के लिए एक बार HTML एलीमेंट्स को क्लोन करता है" },
+          C: { en: "used on an array of objects", hi: "आब्जेक्ट्स के एक एरे पर प्रयोग किया जाता है" },
+          D: { en: "defines initial values for an Angular JS application", hi: "एंगुलर JS एप्लिकेशन के लिए प्रारंभिक मानों को परिभाषित करता है" }
+        },
+        ans: "D",
+        exp: "ng-repeat iterates over a collection/array to repeat elements; ng-init is used to initialize variables/values."
+      },
+      {
+        id: 69,
+        en: "Which operator is used to get datatype of a variable in JavaScript ?",
+        hi: "जावास्क्रिप्ट में एक वेरिएबल का डेटाटाइप प्राप्त करने के लिए किस ऑपरेटर का उपयोग किया जाता है ?",
+        options: {
+          A: { en: "instanceof", hi: "instanceof" },
+          B: { en: "gettype", hi: "gettype" },
+          C: { en: "typeof", hi: "typeof" },
+          D: { en: "none of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "The unary typeof operator returns a string indicating the type of an operand in JavaScript."
+      },
+      {
+        id: 70,
+        en: "MIME stands for",
+        hi: "एमआईएमई का अर्थ ________ है।",
+        options: {
+          A: { en: "Multipurpose Internet Mail Extensions", hi: "मल्टीपर्पज़ इंटरनेट मेल एक्सटेंशन" },
+          B: { en: "Multipurpose Instant Mail Extensions", hi: "मल्टीपर्पज़ इंस्टेंट मेल एक्सटेंशन" },
+          C: { en: "Multipurpose Internet Message Extensions", hi: "मल्टीपर्पज़ इंटरनेट मैसेज एक्सटेंशन" },
+          D: { en: "Multipurpose Instant Message Exchange", hi: "मल्टीपर्पज़ इंस्टेंट मैसेज एक्स्चेंज" }
+        },
+        ans: "A",
+        exp: "MIME stands for Multipurpose Internet Mail Extensions, used to identify content media types (e.g., text/html, image/png)."
+      },
+      {
+        id: 71,
+        en: "Shortcut keys to hide lines in Notepad++ :",
+        hi: "नोटपैड ++ में लाइनों को छिपाने के लिए शॉर्टकट कुंजियाँ :",
+        options: {
+          A: { en: "Alt+H", hi: "Alt+H" },
+          B: { en: "Shift+H", hi: "Shift+H" },
+          C: { en: "CTRL+H", hi: "CTRL+H" },
+          D: { en: "None of the above", hi: "None of the above" }
+        },
+        ans: "A",
+        exp: "In Notepad++, Alt+H hides selected lines (Alt+Shift+H unhides hidden lines), whereas Ctrl+H opens Replace."
+      },
+      {
+        id: 72,
+        en: "Which of the following is not a type of Screen frames in HTML?",
+        hi: "निम्नलिखित में से कौन HTML में एक प्रकार का स्क्रीन फ्रेम नहीं है ?",
+        options: {
+          A: { en: "iframe", hi: "iframe" },
+          B: { en: "uframe", hi: "uframe" },
+          C: { en: "no frame", hi: "नो फ्रेम" },
+          D: { en: "frameset", hi: "फ्रेमसेट" }
+        },
+        ans: "B",
+        exp: "HTML frame concepts include frameset, noframes, and iframe; 'uframe' is not an HTML frame element."
+      },
+      {
+        id: 73,
+        en: "Lasso tool is best used for :",
+        hi: "लैस्सो टूल का सबसे अच्छा उपयोग ________ के लिए किया जाता है।",
+        options: {
+          A: { en: "Cleaning up a selection that you started with another tool.", hi: "एक सेलेक्शन को क्लीन करना जिसे आपने किसी अन्य टूल से शुरू किया था" },
+          B: { en: "Deselecting the selection already done", hi: "पहले से हो चुके चयन का चयन रद्द करना" },
+          C: { en: "Remove a selection", hi: "सेलेक्शन रिमूव करने के लिए" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "A",
+        exp: "The Lasso tool allows freehand selection and refining/cleaning up edges of an existing selection."
+      },
+      {
+        id: 74,
+        en: "Which of the following directives is used to start an angular JS application ?",
+        hi: "निम्नलिखित में से किस निर्देश का उपयोग एंगुलर JS एप्लिकेशन को प्रारंभ करने के लिए किया जाता है ?",
+        options: {
+          A: { en: "ng-repeat", hi: "ng-repeat" },
+          B: { en: "ng-init", hi: "ng-init" },
+          C: { en: "ng-app", hi: "ng-app" },
+          D: { en: "ng-model", hi: "ng-model" }
+        },
+        ans: "C",
+        exp: "ng-app marks the root element and starts/bootstraps an AngularJS application."
+      },
+      {
+        id: 75,
+        en: "__________ makes the text bold.",
+        hi: "__________ टेक्स्ट को बोल्ड बनाता है।",
+        options: {
+          A: { en: "font-length : bold", hi: "font-length : bold" },
+          B: { en: "font-weight: bold", hi: "font-weight: bold" },
+          C: { en: "font-style: bold", hi: "font-style: bold" },
+          D: { en: "text-align: bold", hi: "text-align: bold" }
+        },
+        ans: "B",
+        exp: "The CSS property font-weight: bold (or numeric 700) makes text bold."
+      },
+      {
+        id: 76,
+        en: "The most important <head> element of a webpage is a container for :",
+        hi: "वेबपेज का सबसे महत्वपूर्ण <head> ________ एलीमेंट के लिए एक कंटेनर है।",
+        options: {
+          A: { en: "Links", hi: "लिंक्स" },
+          B: { en: "Webpages", hi: "वेबपेजिस" },
+          C: { en: "Metadata", hi: "मेटाडाटा" },
+          D: { en: "Pictures", hi: "पिक्चर्स" }
+        },
+        ans: "C",
+        exp: "The <head> section contains metadata (such as <title>, <meta>, <link>, and <style>) about the HTML document."
+      },
+      {
+        id: 77,
+        en: "Identify the browser which can render HTML 5 tags.",
+        hi: "उस ब्राउज़र की पहचान करें जो HTML 5 टैग प्रस्तुत कर सकता है ?",
+        options: {
+          A: { en: "Safari", hi: "सफारी" },
+          B: { en: "Chrome", hi: "क्रोम" },
+          C: { en: "Edge", hi: "एज" },
+          D: { en: "All the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "D",
+        exp: "Modern browsers including Safari, Google Chrome, and Microsoft Edge all support HTML5 tags."
+      },
+      {
+        id: 78,
+        en: "Which statement is not true for the headings in W3.Font ?",
+        hi: "W3.Font में हेडिंग्स के लिए कौन सा कथन सत्य नहीं है?",
+        options: {
+          A: { en: "Segoe UI is the default font for headings", hi: "Segoe UI हेडिंग्स के लिए डिफ़ॉल्ट फ़ॉन्ट है" },
+          B: { en: "Segoe UI has a more narrow letter spacing", hi: "Segoe UI में अधिक नैरो लेटर स्पेसिंग है" },
+          C: { en: "Headings allow a lesser number of letters in the headings", hi: "हेडिंग्स, हेडिंग्स में कम संख्या में अक्षरों की अनुमति देती हैं" },
+          D: { en: "Smallest heading tag is <h6>", hi: "सबसे छोटा हेडिंग टैग <h6> है" }
+        },
+        ans: "C",
+        exp: "HTML headings do not restrict character counts by rule; Segoe UI is used as the heading font in W3.CSS and <h6> is the smallest heading tag."
+      },
+      {
+        id: 79,
+        en: "What is not correct about Embedded Style Sheets ?",
+        hi: "एंबेडेड स्टाइल शीट्स के बारे में क्या सही नहीं है?",
+        options: {
+          A: { en: "Embedded style sheets enable to embed an entire CSS document in an XHTML document's head section", hi: "एंबेडेड स्टाइल शीट एक संपूर्ण CSS दस्तावेज़ को एक XHTML दस्तावेज़ के मुख्य भाग में एम्बेड करने में सक्षम बनाती है" },
+          B: { en: "Class Selectors are used in Embedded Style sheets", hi: "क्लास सेलेक्टर्स का उपयोग एंबेडेड स्टाइल शीट में किया जाता है" },
+          C: { en: "The style element's type attribute specifies the Multipurpose Internet Mail Extensions (MIME) type that describes a file's content", hi: "शैली तत्व का प्रकार विशेषता मल्टीपर्पस इंटरनेट मेल एक्सटेंशन (MIME) प्रकार को निर्दिष्ट करता है जो फ़ाइल की सामग्री का वर्णन करता है" },
+          D: { en: "All the statements are correct", hi: "सभी कथन सही हैं" }
+        },
+        ans: "D",
+        exp: "Embedded style sheets place CSS rules inside <style type=\"text/css\"> in the head and support class selectors; all listed statements are correct."
+      },
+      {
+        id: 80,
+        en: "Which statements are correct regarding w3-panel ?",
+        hi: "w3-panel के संबंध में कौन से कथन सही हैं :",
+        options: {
+          A: { en: "w3-panel class is perfect for displaying notes.", hi: "w3-panel क्लास नोट्स प्रदर्शित करने के लिए एकदम सही है।" },
+          B: { en: "w3-panel class is perfect for displaying quotes.", hi: "w3-panel क्लास कोट्स प्रदर्शित करने के लिए एकदम सही है।" },
+          C: { en: "w3-panel class is perfect for displaying alerts.", hi: "w3-panel क्लास अलर्ट प्रदर्शित करने के लिए एकदम सही है।" },
+          D: { en: "all statements are correct.", hi: "सभी कथन सही हैं।" }
+        },
+        ans: "D",
+        exp: "w3-panel is a container class with top/bottom margin and left/right padding ideal for notes, quotes, and alert boxes."
+      },
+      {
+        id: 81,
+        en: "Identify the incorrect statement about a PseudoClass in CSS.",
+        hi: "सीएसएस में सूडोक्लास (PseudoClass) के बारे में गलत कथन की पहचान करें :",
+        options: {
+          A: { en: "It is a style class defined in CSS", hi: "यह CSS में परिभाषित एक स्टाइल क्लास है" },
+          B: { en: "It gives the author access to content not specifically declared in the document", hi: "यह लेखक को दस्तावेज़ में विशेष रूप से घोषित नहीं की गई सामग्री तक पहुँच प्रदान करता है" },
+          C: { en: "Pseudoclass is separated by an underscore from the name of the element", hi: "सूडोक्लास को एलीमेंट के नाम से अंडरस्कोर द्वारा अलग किया जाता है" },
+          D: { en: "Pseudoclass are separated by a colon from the name of the element", hi: "सूडोक्लास को एलीमेंट के नाम से एक कोलोन द्वारा अलग किया जाता है" }
+        },
+        ans: "C",
+        exp: "A CSS pseudo-class is separated from the selector by a colon (:), such as a:hover—never an underscore."
+      },
+      {
+        id: 82,
+        en: "Color enhancement refers to",
+        hi: "रंग वृद्धि ________ को संदर्भित करता है।",
+        options: {
+          A: { en: "Enhance only foreground of image", hi: "इमेज का केवल फोरग्राउंड बढ़ाने के लिए" },
+          B: { en: "Any type of process or treatment that modifies or enhances the color of a natural diamond", hi: "किसी भी प्रकार की प्रक्रिया या उपचार जो प्राकृतिक हीरे के रंग को संशोधित या बढ़ाता है" },
+          C: { en: "Enhance only background of image", hi: "केवल इमेज का बैकग्राउंड बढ़ाने के लिए" },
+          D: { en: "None of the above", hi: "इनमें से कोई भी नहीं" }
+        },
+        ans: "D",
+        exp: "In digital imaging/web graphics, color enhancement adjusts color attributes (saturation, contrast, vibrance, balance) across an image rather than only foreground, only background, or gemstones."
+      },
+      {
+        id: 83,
+        en: "Which keyword is a must to use when JavaScript code is to run in older browser ?",
+        hi: "जावास्क्रिप्ट कोड को पुराने ब्राउज़र में चलाने के लिए किस कीवर्ड का उपयोग करना आवश्यक है ?",
+        options: {
+          A: { en: "var", hi: "var" },
+          B: { en: "let", hi: "let" },
+          C: { en: "const", hi: "const" },
+          D: { en: "none of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "A",
+        exp: "var has been supported since early ECMAScript/JavaScript versions, whereas let and const were introduced later in ES6 (ES2015)."
+      },
+      {
+        id: 84,
+        en: "Which CSS specification was first declared to become an official W3C Recommendation ?",
+        hi: "आधिकारिक W3C अनुशंसा बनने के लिए सबसे पहले कौन सा CSS विनिर्देश घोषित किया गया था :",
+        options: {
+          A: { en: "CSS level 2", hi: "CSS level 2" },
+          B: { en: "CSS level 0", hi: "CSS level 0" },
+          C: { en: "CSS level 1", hi: "CSS level 1" },
+          D: { en: "CSS level 2.1", hi: "CSS level 2.1" }
+        },
+        ans: "C",
+        exp: "CSS Level 1 became an official W3C Recommendation in December 1996 (revised in 1999)."
+      },
+      {
+        id: 85,
+        en: "Variables in JavaScript cannot be declared using:",
+        hi: "जावास्क्रिप्ट में वेरिएबल को ________ का प्रयोग करके घोषित नहीं किया जा सकता।",
+        options: {
+          A: { en: "var", hi: "var" },
+          B: { en: "let", hi: "let" },
+          C: { en: "nothing", hi: "nothing" },
+          D: { en: "set", hi: "set" }
+        },
+        ans: "D",
+        exp: "JavaScript variables are declared with var, let, or const (or assigned implicitly without a keyword), not with a 'set' declaration keyword."
+      },
+      {
+        id: 86,
+        en: "Which class property makes an image transparent ?",
+        hi: "कौन सी क्लास प्रापर्टी ईमेज को ट्रांसपैरेंट बनाती है ?",
+        options: {
+          A: { en: "w3-opacity", hi: "w3-opacity" },
+          B: { en: "w3-trans", hi: "w3-trans" },
+          C: { en: "w3-grayscale", hi: "w3-grayscale" },
+          D: { en: "None of the above", hi: "None of the above" }
+        },
+        ans: "A",
+        exp: "In W3.CSS, w3-opacity applies transparency/opacity to elements including images."
+      },
+      {
+        id: 87,
+        en: "An index page is",
+        hi: "इंडेक्स पेज ________ है।",
+        options: {
+          A: { en: "an index of encyclopedia articles", hi: "विश्वकोश लेखों का एक सूचकांक" },
+          B: { en: "where all Internet data is stored", hi: "जहाँ सभी इंटरनेट डेटा संग्रहीत हैं" },
+          C: { en: "required for access to the Internet", hi: "इंटरनेट तक पहुँच के लिए आवश्यक" },
+          D: { en: "the first page of a website", hi: "वेबसाइट का पहला पेज" }
+        },
+        ans: "D",
+        exp: "An index page (commonly index.html) serves as the default landing/home page of a website or directory."
+      },
+      {
+        id: 88,
+        en: "What does the .edu domain represents ?",
+        hi: ".edu डोमेन क्या दर्शाता है ?",
+        options: {
+          A: { en: "Education domain", hi: "एजुकेशन डोमेन" },
+          B: { en: "Commercial domain", hi: "कॉमर्शियल डोमेन" },
+          C: { en: "E-Learning domain", hi: "ई-लर्निंग डोमेन" },
+          D: { en: "Entertainment domain", hi: "एंटरटेनमेंट डोमेन" }
+        },
+        ans: "A",
+        exp: ".edu is a sponsored top-level domain (sTLD) designating educational institutions."
+      },
+      {
+        id: 89,
+        en: "Which is not a valid list type in W3.List?",
+        hi: "W3.List में कौन एक वैलिड लिस्ट टाइप नहीं है?",
+        options: {
+          A: { en: "Small", hi: "Small" },
+          B: { en: "XSmall", hi: "XSmall" },
+          C: { en: "Large", hi: "Large" },
+          D: { en: "XLarge", hi: "XLarge" }
+        },
+        ans: "B",
+        exp: "W3.CSS list sizing classes include w3-small, w3-large, w3-xlarge, w3-xxlarge, etc.—'XSmall' is not a standard W3.CSS list size class."
+      },
+      {
+        id: 90,
+        en: "Identify the invalid <input> tag \"type\" attribute value.",
+        hi: "इनवैलिड <input> टैग \"type\" विशेषता मान की पहचान करें :",
+        options: {
+          A: { en: "radiobox", hi: "रेडियोबॉक्स" },
+          B: { en: "checkbox", hi: "चेकबॉक्स" },
+          C: { en: "submit", hi: "सबमिट" },
+          D: { en: "text", hi: "टेक्स्ट" }
+        },
+        ans: "A",
+        exp: "Valid input types are radio, checkbox, submit, text, etc.—'radiobox' is invalid (it is type=\"radio\")."
+      },
+      {
+        id: 91,
+        en: "Which JavaScript statement is used to perform different actions based on different conditions ?",
+        hi: "विभिन्न स्थितियों के आधार पर विभिन्न क्रियाओं को करने के लिए किस जावास्क्रिप्ट स्टेटमेंट का उपयोग किया जाता है ?",
+        options: {
+          A: { en: "if", hi: "if" },
+          B: { en: "for", hi: "for" },
+          C: { en: "while", hi: "while" },
+          D: { en: "switch", hi: "switch" }
+        },
+        ans: "D",
+        exp: "The switch statement evaluates an expression and executes matching case blocks based on conditions/values (alongside if/else if/else)."
+      },
+      {
+        id: 92,
+        en: "Which of the following can be used as a prefix for Directives ?",
+        hi: "निम्नलिखित में से किसका प्रयोग निर्देशों (Directives) के उपसर्ग (prefix) के रूप में किया जा सकता है?",
+        options: {
+          A: { en: "data", hi: "डाटा" },
+          B: { en: "ng-", hi: "ng-" },
+          C: { en: "Both (A) and (B)", hi: "(A) और (B) दोनों" },
+          D: { en: "None of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "AngularJS normalizes directive names across prefixes such as ng-, data-ng-, x-ng-, etc., keeping HTML valid."
+      },
+      {
+        id: 93,
+        en: "JavaScript can change :",
+        hi: "जावास्क्रिप्ट ________ को बदल सकता है।",
+        options: {
+          A: { en: "HTML Content", hi: "HTML कंटेन्ट" },
+          B: { en: "HTML Attribute Values", hi: "HTML एट्रीब्यूट वैल्यूज" },
+          C: { en: "HTML Styles", hi: "HTML स्टाइल्स" },
+          D: { en: "All of the above", hi: "उपरोक्त सभी" }
+        },
+        ans: "D",
+        exp: "Through the DOM, JavaScript can dynamically modify HTML element content, attributes, and CSS styles."
+      },
+      {
+        id: 94,
+        en: "What protocol is used by all computer connections to the Internet ?",
+        hi: "इंटरनेट के सभी कंप्यूटर कनेक्शन द्वारा किस प्रोटोकॉल का उपयोग किया जाता है ?",
+        options: {
+          A: { en: "UDP", hi: "यूडीपी" },
+          B: { en: "FTP", hi: "एफटीपी" },
+          C: { en: "TCP/IP", hi: "टीसीपी/आईपी" },
+          D: { en: "Telnet", hi: "टेलनेट" }
+        },
+        ans: "C",
+        exp: "TCP/IP (Transmission Control Protocol / Internet Protocol) is the foundational communication protocol suite of the Internet."
+      },
+      {
+        id: 95,
+        en: "__________ is used to specify a new condition to test if the first condition is false.",
+        hi: "पहली कंडीशन गलत होने पर परीक्षण करने के लिए एक नई कंडीशन निर्दिष्ट करने के लिए __________ का उपयोग किया जाता है।",
+        options: {
+          A: { en: "if", hi: "if" },
+          B: { en: "else", hi: "else" },
+          C: { en: "else if", hi: "else if" },
+          D: { en: "none of the above", hi: "उपरोक्त में से कोई नहीं" }
+        },
+        ans: "C",
+        exp: "else if tests an additional condition when the preceding if condition evaluates to false."
+      },
+      {
+        id: 96,
+        en: "Identify the non-semantic elements in HTML tags.",
+        hi: "HTML टैग्स में नॉन-सेमांटिक एलीमेंट्स की पहचान करें ?",
+        options: {
+          A: { en: "<div>", hi: "<div>" },
+          B: { en: "<form>", hi: "<form>" },
+          C: { en: "<table>", hi: "<table>" },
+          D: { en: "<article>", hi: "<article>" }
+        },
+        ans: "A",
+        exp: "<div> (and <span>) are generic non-semantic containers because their tag names do not describe the meaning of their content."
+      },
+      {
+        id: 97,
+        en: "Which is not true about CSS ?",
+        hi: "CSS के बारे में कौन सा कथन सही नहीं है ?",
+        options: {
+          A: { en: "CSS is Cascading Style Sheet", hi: "CSS कैस्केडिंग स्टाइल शीट है" },
+          B: { en: "Separate content from presentation", hi: "प्रस्तुति से अलग कंटैंट" },
+          C: { en: "Establish visual layout of a Webpage", hi: "वेबपेज का विजुअल लेआउट स्थापित करें" },
+          D: { en: "Markup the content of the webpage", hi: "वेबपेज की सामग्री को मार्कअप करें" }
+        },
+        ans: "D",
+        exp: "Marking up document content is the job of HTML (HyperText Markup Language), whereas CSS styles and lays out the content."
+      },
+      {
+        id: 98,
+        en: "Which is not a valid text alignment class in W3.Text?",
+        hi: "कौन W3.Text में मान्य टेक्स्ट अलाइनमेंट क्लास नहीं है?",
+        options: {
+          A: { en: "w3-left-align", hi: "w3-left-align" },
+          B: { en: "w3-right-align", hi: "w3-right-align" },
+          C: { en: "w3-center", hi: "w3-center" },
+          D: { en: "w3-center-align", hi: "w3-center-align" }
+        },
+        ans: "D",
+        exp: "W3.CSS uses w3-left-align, w3-right-align, and w3-center (not w3-center-align)."
+      },
+      {
+        id: 99,
+        en: "HTTP PUT request method is used to :",
+        hi: "HTTP PUT रिक्वेस्ट मेथड का उपयोग ________ किया जाता है।",
+        options: {
+          A: { en: "Return contents of a specified document", hi: "निर्दिष्ट दस्तावेज़ की अंतर्वस्तु लौटाने के लिए" },
+          B: { en: "Return header information", hi: "हेडर इन्फॉर्मेशन लौटने के लिए" },
+          C: { en: "Replace the specified document with the enclosed data", hi: "निर्दिष्ट दस्तावेज़ को संलग्न डेटा से बदलने के लिए" },
+          D: { en: "Execute the specified document with the enclosed data", hi: "निर्दिष्ट दस्तावेज़ को संलग्न डेटा के साथ निष्पादित करने के लिए" }
+        },
+        ans: "C",
+        exp: "HTTP PUT replaces/creates the target resource at the specified URI with the request payload."
+      },
+      {
+        id: 100,
+        en: "Which statement is used to come out switch block ?",
+        hi: "स्विच ब्लॉक से बाहर आने के लिए किस स्टेटमेंट का प्रयोग किया जाता है ?",
+        options: {
+          A: { en: "exit", hi: "exit" },
+          B: { en: "break", hi: "break" },
+          C: { en: "default", hi: "default" },
+          D: { en: "out", hi: "out" }
+        },
+        ans: "B",
+        exp: "The break statement terminates a switch case and exits the switch block."
+      }
+    ];
+
+    /* =====================================================================
+       Application State & DOM References
+       ===================================================================== */
+    const INITIAL_SECONDS = 2 * 60 * 60; // 120 minutes (2:00:00)
+
+    const state = {
+      answers: {},       // { [qId]: 'A' | 'B' | 'C' | 'D' }
+      review: {},        // { [qId]: boolean }
+      submitted: false,
+      filter: "all",
+      lang: "both",
+      remainingSec: INITIAL_SECONDS,
+      timerRunning: false,
+      timerId: null
+    };
+
+    const el = {
+      questionsContainer: document.getElementById("questionsContainer"),
+      paletteGrid: document.getElementById("paletteGrid"),
+      statAnswered: document.getElementById("statAnswered"),
+      statReview: document.getElementById("statReview"),
+      statUnanswered: document.getElementById("statUnanswered"),
+      visibleCountLabel: document.getElementById("visibleCountLabel"),
+      sectionFilter: document.getElementById("sectionFilter"),
+      timerDisplay: document.getElementById("timerDisplay"),
+      timerToggleBtn: document.getElementById("timerToggleBtn"),
+      timerResetBtn: document.getElementById("timerResetBtn"),
+      candidateName: document.getElementById("candidateName"),
+      candidateRoll: document.getElementById("candidateRoll"),
+      scoreSummaryCard: document.getElementById("scoreSummaryCard"),
+      resultGreeting: document.getElementById("resultGreeting"),
+      resultCandidateMeta: document.getElementById("resultCandidateMeta"),
+      gradeBadge: document.getElementById("gradeBadge"),
+      scoreTotal: document.getElementById("scoreTotal"),
+      scorePercentage: document.getElementById("scorePercentage"),
+      scoreCorrect: document.getElementById("scoreCorrect"),
+      scoreWrong: document.getElementById("scoreWrong"),
+      scoreUnanswered: document.getElementById("scoreUnanswered"),
+      toggleAllExplanationsBtn: document.getElementById("toggleAllExplanationsBtn"),
+      submitModal: document.getElementById("submitModal"),
+      submitModalSummary: document.getElementById("submitModalSummary"),
+      cancelSubmitBtn: document.getElementById("cancelSubmitBtn"),
+      confirmSubmitBtn: document.getElementById("confirmSubmitBtn"),
+      embedModal: document.getElementById("embedModal"),
+      openEmbedBtn: document.getElementById("openEmbedBtn"),
+      closeEmbedBtn: document.getElementById("closeEmbedBtn"),
+      copyEmbedBtn: document.getElementById("copyEmbedBtn"),
+      copyUrlBtn: document.getElementById("copyUrlBtn"),
+      bloggerEmbedCode: document.getElementById("bloggerEmbedCode"),
+      blogUrlInput: document.getElementById("blogUrlInput"),
+      printPaperBtn: document.getElementById("printPaperBtn"),
+      toastBox: document.getElementById("toastBox")
+    };
+
+    /* =====================================================================
+       Utility Functions
+       ===================================================================== */
+    function showToast(message) {
+      el.toastBox.textContent = message;
+      el.toastBox.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => {
+        el.toastBox.classList.remove("show");
+      }, 2400);
+    }
+
+    function formatHMS(totalSec) {
+      const safe = Math.max(0, totalSec);
+      const h = Math.floor(safe / 3600);
+      const m = Math.floor((safe % 3600) / 60);
+      const s = safe % 60;
+      return [h, m, s].map((v) => String(v).padStart(2, "0")).join(":");
+    }
+
+    function copyTextFallback(text, successMsg) {
+      const helper = document.createElement("textarea");
+      helper.value = text;
+      helper.setAttribute("readonly", "");
+      helper.style.position = "fixed";
+      helper.style.opacity = "0";
+      document.body.appendChild(helper);
+      helper.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (err) {
+        showToast("Unable to copy automatically; please copy manually.");
+      }
+      document.body.removeChild(helper);
+    }
+
+    /* =====================================================================
+       Rendering Questions & Question Palette
+       ===================================================================== */
+    function matchesFilter(q) {
+      const f = state.filter;
+      const ans = state.answers[q.id];
+      const isRev = Boolean(state.review[q.id]);
+
+      if (f === "all") return true;
+      if (f === "q1-25") return q.id >= 1 && q.id <= 25;
+      if (f === "q26-50") return q.id >= 26 && q.id <= 50;
+      if (f === "q51-75") return q.id >= 51 && q.id <= 75;
+      if (f === "q76-100") return q.id >= 76 && q.id <= 100;
+      if (f === "review") return isRev;
+      if (f === "unanswered") return !ans;
+      if (f === "wrong") return state.submitted && Boolean(ans) && ans !== q.ans;
+      return true;
+    }
+
+    function renderQuestions() {
+      el.questionsContainer.innerHTML = "";
+      const filtered = M2R5_QUESTIONS.filter(matchesFilter);
+      el.visibleCountLabel.textContent = `${filtered.length} Shown`;
+
+      if (filtered.length === 0) {
+        el.questionsContainer.innerHTML = `
+          <div class="vce-q-card" style="text-align:center;padding:28px;">
+            <p style="margin:0 0 10px 0;font-weight:700;">No questions match the current filter.</p>
+            <button type="button" class="vce-btn vce-btn-primary vce-btn-sm" id="resetFilterEmptyBtn">Show All 100 Questions</button>
+          </div>
+        `;
+        const btn = document.getElementById("resetFilterEmptyBtn");
+        if (btn) {
+          btn.addEventListener("click", () => {
+            state.filter = "all";
+            el.sectionFilter.value = "all";
+            renderQuestions();
+          });
+        }
+        return;
+      }
+
+      const fragment = document.createDocumentFragment();
+
+      filtered.forEach((q) => {
+        const chosen = state.answers[q.id] || null;
+        const isRev = Boolean(state.review[q.id]);
+
+        const card = document.createElement("article");
+        card.className = "vce-q-card";
+        card.id = `q-card-${q.id}`;
+        if (isRev && !state.submitted) card.classList.add("is-review");
+
+        let statusBadgeHtml = "";
+        if (state.submitted) {
+          if (!chosen) {
+            card.classList.add("graded-unans");
+            statusBadgeHtml = `<span class="vce-q-status-tag tag-unans">Unattempted (0) &bull; Correct: ${q.ans}</span>`;
+          } else if (chosen === q.ans) {
+            card.classList.add("graded-correct");
+            statusBadgeHtml = `<span class="vce-q-status-tag tag-correct">Correct (+1)</span>`;
+          } else {
+            card.classList.add("graded-wrong");
+            statusBadgeHtml = `<span class="vce-q-status-tag tag-wrong">Incorrect (0) &bull; Correct: ${q.ans}</span>`;
+          }
+        } else if (isRev) {
+          statusBadgeHtml = `<span class="vce-q-status-tag tag-review">Marked for Review</span>`;
+        }
+
+        const header = document.createElement("div");
+        header.className = "vce-q-header";
+        header.innerHTML = `
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="vce-q-badge">Question ${q.id} / 100</span>
+            ${statusBadgeHtml}
+          </div>
+          <div class="vce-q-actions">
+            <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" data-action="review" data-qid="${q.id}">
+              ${isRev ? "Unmark Review" : "Mark for Review"}
+            </button>
+            <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" data-action="clear" data-qid="${q.id}" ${state.submitted ? "disabled" : ""}>
+              Clear
+            </button>
+            <button type="button" class="vce-btn vce-btn-outline vce-btn-sm" data-action="explain" data-qid="${q.id}">
+              ${state.submitted ? "Answer &amp; Note" : "Hint / Key"}
+            </button>
+          </div>
+        `;
+
+        const promptEn = document.createElement("p");
+        promptEn.className = "vce-q-prompt-en";
+        promptEn.textContent = `${q.id}. ${q.en}`;
+
+        const promptHi = document.createElement("p");
+        promptHi.className = "vce-q-prompt-hi";
+        promptHi.textContent = `${q.id}. ${q.hi}`;
+
+        const optionsWrap = document.createElement("div");
+        optionsWrap.className = "vce-options";
+
+        ["A", "B", "C", "D"].forEach((optKey) => {
+          const optData = q.options[optKey];
+          const optLabel = document.createElement("label");
+          optLabel.className = "vce-option-label";
+
+          if (chosen === optKey) optLabel.classList.add("selected");
+
+          if (state.submitted) {
+            if (optKey === q.ans) {
+              optLabel.classList.add("opt-correct-answer");
+            } else if (chosen === optKey && optKey !== q.ans) {
+              optLabel.classList.add("opt-wrong-choice");
+            }
+          }
+
+          const radio = document.createElement("input");
+          radio.type = "radio";
+          radio.name = `q_${q.id}`;
+          radio.value = optKey;
+          radio.checked = chosen === optKey;
+          radio.disabled = state.submitted;
+          radio.addEventListener("change", () => {
+            state.answers[q.id] = optKey;
+            updateStatsAndPalette();
+            renderQuestions();
+          });
+
+          const keySpan = document.createElement("span");
+          keySpan.className = "vce-opt-key";
+          keySpan.textContent = `(${optKey})`;
+
+          const bodyDiv = document.createElement("span");
+          bodyDiv.className = "vce-opt-body";
+          bodyDiv.innerHTML = `
+            <span class="vce-opt-en vce-en-text">${optData.en}</span>
+            <span class="vce-opt-hi vce-hi-text">${optData.hi}</span>
+          `;
+
+          optLabel.appendChild(radio);
+          optLabel.appendChild(keySpan);
+          optLabel.appendChild(bodyDiv);
+          optionsWrap.appendChild(optLabel);
+        });
+
+        const explainBox = document.createElement("div");
+        explainBox.className = "vce-explain-box" + (state.submitted ? " open" : "");
+        explainBox.id = `explain-${q.id}`;
+        explainBox.innerHTML = `
+          <strong>Answer Key: (${q.ans}) ${q.options[q.ans].en}</strong><br />
+          <span style="color:var(--text-muted);">${q.exp}</span>
+        `;
+
+        card.appendChild(header);
+        card.appendChild(promptEn);
+        card.appendChild(promptHi);
+        card.appendChild(optionsWrap);
+        card.appendChild(explainBox);
+        fragment.appendChild(card);
+      });
+
+      el.questionsContainer.appendChild(fragment);
+    }
+
+    function updateStatsAndPalette() {
+      let answeredCount = 0;
+      let reviewCount = 0;
+
+      M2R5_QUESTIONS.forEach((q) => {
+        if (state.answers[q.id]) answeredCount++;
+        if (state.review[q.id]) reviewCount++;
+      });
+
+      const unansweredCount = M2R5_QUESTIONS.length - answeredCount;
+      el.statAnswered.textContent = answeredCount;
+      el.statReview.textContent = reviewCount;
+      el.statUnanswered.textContent = unansweredCount;
+
+      el.paletteGrid.innerHTML = "";
+      const frag = document.createDocumentFragment();
+
+      M2R5_QUESTIONS.forEach((q) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "vce-q-dot";
+        dot.textContent = q.id;
+        dot.title = `Jump to Question ${q.id}`;
+
+        const chosen = state.answers[q.id];
+        const isRev = Boolean(state.review[q.id]);
+
+        if (state.submitted) {
+          if (!chosen) dot.classList.add("graded-unans");
+          else if (chosen === q.ans) dot.classList.add("graded-correct");
+          else dot.classList.add("graded-wrong");
+        } else {
+          if (chosen) dot.classList.add("answered");
+          if (isRev) dot.classList.add("review");
+        }
+
+        dot.addEventListener("click", () => {
+          if (!matchesFilter(q)) {
+            state.filter = "all";
+            el.sectionFilter.value = "all";
+            renderQuestions();
+          }
+          const target = document.getElementById(`q-card-${q.id}`);
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        });
+
+        frag.appendChild(dot);
+      });
+
+      el.paletteGrid.appendChild(frag);
+    }
+
+    /* =====================================================================
+       Grading Engine & Grade Calculation
+       ===================================================================== */
+    function computeGrade(percentage) {
+      if (percentage >= 85) return "S Grade (85%+)";
+      if (percentage >= 75) return "A Grade (75–84%)";
+      if (percentage >= 65) return "B Grade (65–74%)";
+      if (percentage >= 55) return "C Grade (55–64%)";
+      if (percentage >= 50) return "D Grade (50–54%)";
+      return "Below 50% (Needs Practice)";
+    }
+
+    function gradeExamNow() {
+      state.submitted = true;
+      stopTimer();
+
+      let correct = 0;
+      let wrong = 0;
+      let unanswered = 0;
+
+      M2R5_QUESTIONS.forEach((q) => {
+        const chosen = state.answers[q.id];
+        if (!chosen) {
+          unanswered++;
+        } else if (chosen === q.ans) {
+          correct++;
+        } else {
+          wrong++;
+        }
+      });
+
+      const totalMarks = correct; // +1 per right answer, 0 negative marking
+      const pct = ((totalMarks / M2R5_QUESTIONS.length) * 100).toFixed(1);
+      const nameVal = el.candidateName.value.trim() || "Candidate";
+      const rollVal = el.candidateRoll.value.trim();
+
+      el.resultGreeting.textContent = `Result for ${nameVal}`;
+      el.resultCandidateMeta.textContent = rollVal
+        ? `Roll No.: ${rollVal} • NIELIT O Level M2-R5 (Jan 2023 Set 1)`
+        : "NIELIT O Level M2-R5 (Jan 2023 Set 1) • Vidya Computer Education, Fatehpur";
+
+      el.gradeBadge.textContent = computeGrade(parseFloat(pct));
+      el.scoreTotal.textContent = `${totalMarks} / 100`;
+      el.scorePercentage.textContent = `${pct}%`;
+      el.scoreCorrect.textContent = correct;
+      el.scoreWrong.textContent = wrong;
+      el.scoreUnanswered.textContent = unanswered;
+
+      el.scoreSummaryCard.classList.add("visible");
+      el.toggleAllExplanationsBtn.style.display = "inline-flex";
+      el.toggleAllExplanationsBtn.textContent = "Hide All Answer Keys & Notes";
+
+      updateStatsAndPalette();
+      renderQuestions();
+      el.scoreSummaryCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      showToast(`Exam graded: ${totalMarks}/100 (${pct}%)`);
+    }
+
+    function openSubmitConfirmation() {
+      if (state.submitted) {
+        gradeExamNow();
+        return;
+      }
+      const answeredCount = Object.keys(state.answers).length;
+      const reviewCount = Object.values(state.review).filter(Boolean).length;
+      const unansCount = M2R5_QUESTIONS.length - answeredCount;
+
+      el.submitModalSummary.innerHTML = `
+        You have answered <strong>${answeredCount}</strong> of <strong>100</strong> questions
+        (<strong>${unansCount}</strong> unattempted, <strong>${reviewCount}</strong> marked for review).<br />
+        Scoring is <strong>+1 mark</strong> per correct answer with <strong>0 negative marking</strong>.
+      `;
+      el.submitModal.classList.add("open");
+    }
+
+    function resetExamState() {
+      state.answers = {};
+      state.review = {};
+      state.submitted = false;
+      state.filter = "all";
+      state.remainingSec = INITIAL_SECONDS;
+      el.sectionFilter.value = "all";
+      el.timerDisplay.textContent = formatHMS(state.remainingSec);
+      el.timerDisplay.classList.remove("warning");
+      el.scoreSummaryCard.classList.remove("visible");
+      el.toggleAllExplanationsBtn.style.display = "none";
+      stopTimer();
+      updateStatsAndPalette();
+      renderQuestions();
+      showToast("Exam reset to fresh attempt.");
+    }
+
+    /* =====================================================================
+       Countdown Timer Controls
+       ===================================================================== */
+    function tickTimer() {
+      if (state.remainingSec > 0) {
+        state.remainingSec--;
+        el.timerDisplay.textContent = formatHMS(state.remainingSec);
+        if (state.remainingSec <= 300) {
+          el.timerDisplay.classList.add("warning");
+        }
+        if (state.remainingSec === 0) {
+          stopTimer();
+          gradeExamNow();
+        }
+      }
+    }
+
+    function startTimer() {
+      if (state.timerRunning || state.submitted) return;
+      state.timerRunning = true;
+      el.timerToggleBtn.textContent = "Pause";
+      state.timerId = setInterval(tickTimer, 1000);
+    }
+
+    function stopTimer() {
+      state.timerRunning = false;
+      el.timerToggleBtn.textContent = "Start";
+      if (state.timerId) {
+        clearInterval(state.timerId);
+        state.timerId = null;
+      }
+    }
+
+    /* =====================================================================
+       Event Listeners
+       ===================================================================== */
+    function bindEvents() {
+      // Language view mode toggle
+      document.querySelectorAll("[data-lang]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const mode = btn.getAttribute("data-lang");
+          state.lang = mode;
+          document.body.classList.remove("lang-both", "lang-en", "lang-hi");
+          document.body.classList.add(`lang-${mode}`);
+          document.querySelectorAll("[data-lang]").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      // Question card delegated buttons (review, clear, explain)
+      el.questionsContainer.addEventListener("click", (ev) => {
+        const btn = ev.target.closest("button[data-action]");
+        if (!btn) return;
+        const action = btn.getAttribute("data-action");
+        const qid = Number(btn.getAttribute("data-qid"));
+
+        if (action === "review") {
+          state.review[qid] = !state.review[qid];
+          updateStatsAndPalette();
+          renderQuestions();
+        } else if (action === "clear") {
+          if (state.submitted) return;
+          delete state.answers[qid];
+          updateStatsAndPalette();
+          renderQuestions();
+        } else if (action === "explain") {
+          const box = document.getElementById(`explain-${qid}`);
+          if (box) box.classList.toggle("open");
+        }
+      });
+
+      // Filter change
+      el.sectionFilter.addEventListener("change", () => {
+        state.filter = el.sectionFilter.value;
+        renderQuestions();
+      });
+
+      // Result filter shortcuts
+      document.getElementById("filterWrongBtn").addEventListener("click", () => {
+        state.filter = "wrong";
+        el.sectionFilter.value = "wrong";
+        renderQuestions();
+      });
+      document.getElementById("filterUnansBtn").addEventListener("click", () => {
+        state.filter = "unanswered";
+        el.sectionFilter.value = "unanswered";
+        renderQuestions();
+      });
+      document.getElementById("filterAllFromResultBtn").addEventListener("click", () => {
+        state.filter = "all";
+        el.sectionFilter.value = "all";
+        renderQuestions();
+      });
+      document.getElementById("reattemptExamBtn").addEventListener("click", resetExamState);
+
+      // Toggle all explanations
+      el.toggleAllExplanationsBtn.addEventListener("click", () => {
+        const boxes = document.querySelectorAll(".vce-explain-box");
+        const anyClosed = Array.from(boxes).some((b) => !b.classList.contains("open"));
+        boxes.forEach((b) => {
+          if (anyClosed) b.classList.add("open");
+          else b.classList.remove("open");
+        });
+        el.toggleAllExplanationsBtn.textContent = anyClosed
+          ? "Hide All Answer Keys & Notes"
+          : "Show All Answer Keys & Notes";
+      });
+
+      // Timer buttons
+      el.timerToggleBtn.addEventListener("click", () => {
+        if (state.timerRunning) stopTimer();
+        else startTimer();
+      });
+      el.timerResetBtn.addEventListener("click", () => {
+        stopTimer();
+        state.remainingSec = INITIAL_SECONDS;
+        el.timerDisplay.textContent = formatHMS(state.remainingSec);
+        el.timerDisplay.classList.remove("warning");
+        showToast("Timer reset to 02:00:00.");
+      });
+
+      // Submit & Reset buttons
+      document.getElementById("submitExamTopBtn").addEventListener("click", openSubmitConfirmation);
+      document.getElementById("submitExamMainBtn").addEventListener("click", openSubmitConfirmation);
+      document.getElementById("resetExamBtn").addEventListener("click", resetExamState);
+
+      el.cancelSubmitBtn.addEventListener("click", () => {
+        el.submitModal.classList.remove("open");
+      });
+      el.confirmSubmitBtn.addEventListener("click", () => {
+        el.submitModal.classList.remove("open");
+        gradeExamNow();
+      });
+
+      // Blogger embed modal & print
+      el.openEmbedBtn.addEventListener("click", () => el.embedModal.classList.add("open"));
+      el.closeEmbedBtn.addEventListener("click", () => el.embedModal.classList.remove("open"));
+      el.copyEmbedBtn.addEventListener("click", () => {
+        copyTextFallback(el.bloggerEmbedCode.value, "Blogger embed snippet copied!");
+      });
+      el.copyUrlBtn.addEventListener("click", () => {
+        copyTextFallback(el.blogUrlInput.value, "Blogger URL copied!");
+      });
+      el.printPaperBtn.addEventListener("click", () => window.print());
+
+      // Close modal on backdrop click
+      [el.submitModal, el.embedModal].forEach((backdrop) => {
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop) backdrop.classList.remove("open");
+        });
+      });
+    }
+
+    /* =====================================================================
+       Initialize App
+       ===================================================================== */
+    bindEvents();
+    updateStatsAndPalette();
+    renderQuestions();
+  </script>
+</body>
+</html>
